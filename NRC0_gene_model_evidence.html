@@ -1,0 +1,514 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>NRC0 gene-model evidence</title><style>body{font-family:system-ui,Segoe UI,Arial,sans-serif;font-size:16px;line-height:1.5;max-width:1100px;margin:24px auto;padding:0 16px;color:#1a1a1a;background:#fff}
+table{border-collapse:collapse;margin:8px 0 16px;font-size:15px}th,td{border:1px solid #999;padding:4px 8px;text-align:left;vertical-align:top}th{background:#eee}
+pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;line-height:1.35;overflow-x:auto;background:#fafafa;border:1px solid #ccc;padding:8px}
+.e{font-weight:700;color:#0b3d91}.i{color:#555}.f{color:#888}.n{color:#666}
+.flag{background:#fff3cd;border-left:6px solid #b58100;padding:6px 10px;margin:8px 0}
+.ok{background:#e7f5ea;border-left:6px solid #2a7d3b;padding:6px 10px;margin:8px 0}
+h1{font-size:26px}h2{font-size:21px;margin-top:34px}h3{font-size:17px}</style></head><body>
+<h1>Genome-level evidence for the NRC0 constructs</h1>
+<p>Each construct protein, and the other NRC0 proteins, were aligned to the genome with miniprot (spliced protein-to-genome alignment). For each gene the page shows the exons, introns, splice sites, stop codon and the genomic sequence, so the gene model can be checked against the genome directly.</p>
+<div class='ok'><b>How to read:</b> the construct is genome-supported if it is covered end to end, the genome translation is identical, every intron has a canonical splice site (GT-AG), a stop codon follows the last exon, and other NRC0 proteins end at the same 3' position (column 3' end = 0).</div>
+<div class='flag'><b>Limits:</b> this is homology support from the genome and related proteins. No RNA-seq was used, so UTRs and the exact transcript start are not tested.</div>
+<h2>Summary</h2><table><tr><th>construct</th><th>gene</th><th>locus</th><th>exons</th><th>introns (nt)</th><th>covered</th><th>identity</th><th>canonical introns</th><th>stop</th><th>orthologs ending at same 3' end</th><th>status</th></tr><tr><td><a href='#b2_1_Ob_2_NRC0'>b2_1_Ob_2_NRC0</a></td><td>Ocimum basilicum ObP08Bg014450.1 (subgenome B)</td><td>ObP1.0ch08B:31428517-31431210 (+)</td><td>1</td><td>none</td><td>1-897/897</td><td>100.0%</td><td>-</td><td>yes</td><td>0/8</td><td>FLAG</td></tr><tr><td><a href='#b2_2_Ml_NRC0'>b2_2_Ml_NRC0</a></td><td>Mimulus lewisii ML6G037900</td><td>LF10_chr6:2368136-2371298 (-)</td><td>2</td><td>493</td><td>1-889/889</td><td>99.9%</td><td>1/1</td><td>yes</td><td>8/9</td><td>FLAG</td></tr><tr><td><a href='#b2_3_Si_NRC0'>b2_3_Si_NRC0</a></td><td>Sesamum indicum XP_011070823.1</td><td>NC_026146.1:16243875-16247413 (+)</td><td>2</td><td>860</td><td>1-892/892</td><td>100.0%</td><td>1/1</td><td>yes</td><td>3/4</td><td>ok</td></tr><tr><td><a href='#b2_4_Sa_NRC0'>b2_4_Sa_NRC0</a></td><td>Striga asiatica GER29871.1</td><td>scaffold14:549066-553374 (-)</td><td>3</td><td>1109,554</td><td>1-881/881</td><td>99.9%</td><td>2/2</td><td>yes</td><td>0/9</td><td>FLAG</td></tr><tr><td><a href='#b2_5_Am_NRC0'>b2_5_Am_NRC0</a></td><td>Antirrhinum majus GWHPBJVT038999</td><td>GWHBJVT00000007:39663908-39666586 (+)</td><td>1</td><td>none</td><td>1-892/892</td><td>100.0%</td><td>-</td><td>yes</td><td>7/8</td><td>ok</td></tr><tr><td><a href='#b1_1_Mg_NRC0'>b1_1_Mg_NRC0</a></td><td>Mimulus guttatus XP_012846196.1</td><td>NW_012193768.1:90923-94314 (-)</td><td>2</td><td>710</td><td>1-893/893</td><td>100.0%</td><td>1/1</td><td>yes</td><td>8/9</td><td>ok</td></tr><tr><td><a href='#b1_2_Ob__1_NRC0'>b1_2_Ob__1_NRC0</a></td><td>Ocimum basilicum ObP08Ag014010.1 (subgenome A)</td><td>ObP1.0ch08A:28587919-28590612 (+)</td><td>1</td><td>none</td><td>1-897/897</td><td>100.0%</td><td>-</td><td>yes</td><td>0/8</td><td>FLAG</td></tr><tr><td><a href='#b1_3_Oe_NRC0'>b1_3_Oe_NRC0</a></td><td>Olea europaea XP_022877138.1</td><td>NC_036242.1:527255-529927 (-)</td><td>1</td><td>none</td><td>1-890/890</td><td>100.0%</td><td>-</td><td>yes</td><td>4/4</td><td>ok</td></tr><tr><td><a href='#b1_4_Sp_NRC0'>b1_4_Sp_NRC0</a></td><td>Salvia splendens XP_042010753.1</td><td>NC_056043.1:10897732-10900756 (-)</td><td>2</td><td>355</td><td>1-889/889</td><td>100.0%</td><td>1/1</td><td>yes</td><td>8/9</td><td>ok</td></tr></table>
+<h2>C-terminal comparison</h2><p>The other NRC0 proteins end in a conserved tail (...LS-x-YPPD-x). Striga differs.</p><table><tr><th>construct</th><th>last 15 residues</th></tr><tr><td>b2_1_Ob_2_NRC0</td><td><code>FKLTIFPPDVGLASN</code></td></tr><tr><td>b2_2_Ml_NRC0</td><td><code>SKGNGFKLSVYPPDQ</code></td></tr><tr><td>b2_3_Si_NRC0</td><td><code>TRGTGFKLSIYPPDQ</code></td></tr><tr><td>b2_4_Sa_NRC0</td><td><code>RSGGGGNGFRLSCVL</code></td></tr><tr><td>b2_5_Am_NRC0</td><td><code>VVNSTFKLLIYPPDI</code></td></tr><tr><td>b1_1_Mg_NRC0</td><td><code>GRGNGFKLSVYPPDQ</code></td></tr><tr><td>b1_2_Ob__1_NRC0</td><td><code>FKLTIFPPDVGLASN</code></td></tr><tr><td>b1_3_Oe_NRC0</td><td><code>QVNNLFKLVIYPPDC</code></td></tr><tr><td>b1_4_Sp_NRC0</td><td><code>NQGTILKLSVYPPDQ</code></td></tr><tr><td>REF_Sly_NRC0</td><td><code>IKDNVFKLVIYPPDI</code></td></tr></table>
+<h2 id="b2_1_Ob_2_NRC0">b2_1_Ob_2_NRC0: Ocimum basilicum ObP08Bg014450.1 (subgenome B)</h2>
+<table><tr><th>Genome file</th><td>Ocimum_basilicum_genome.fna</td></tr><tr><th>Locus</th><td>ObP1.0ch08B:31428517-31431210, strand +</td></tr><tr><th>Construct covered by genome</th><td>residues 1-897 of 897</td></tr><tr><th>Genome translation vs construct</th><td>100.0% identical; 0 difference(s)</td></tr><tr><th>Start codon</th><td>ATG</td></tr><tr><th>Stop codon</th><td>TAG at ObP1.0ch08B:31431208-31431210</td></tr></table>
+<div class="flag">C-terminus differs from most other NRC0 proteins: orthologs align up to the 3&#x27; end -18,-87 nt earlier than this construct (see C-terminal table).</div>
+<div class="ok"><b>Note:</b> Single-exon gene, so no intron can be misplaced. The C-terminus is 6 aa longer than in the other NRC0 proteins (same in the A and B homoeologs).</div>
+<h3>Exons (transcript order)</h3><table><tr><th>#</th><th>genomic start-end</th><th>length (nt)</th><th>CDS nt</th></tr><tr><td>1</td><td>31428517-31431210</td><td>2694</td><td>1-2694</td></tr></table>
+<p>Single-exon gene: no introns, so there is no splice junction to misplace.</p>
+<h3>Other NRC0 proteins aligned to the same locus</h3><table><tr><th>protein</th><th>identity</th><th>positive</th><th>aligned</th><th>3' end vs construct (nt)</th></tr><tr><td>b2_2_Ml_NRC0</td><td>0.56</td><td>0.73</td><td>1-889/889</td><td>-18</td></tr><tr><td>b2_3_Si_NRC0</td><td>0.56</td><td>0.74</td><td>1-892/892</td><td>-18</td></tr><tr><td>b2_4_Sa_NRC0</td><td>0.53</td><td>0.70</td><td>1-866/881</td><td>-87</td></tr><tr><td>b2_5_Am_NRC0</td><td>0.77</td><td>0.89</td><td>1-892/892</td><td>-18</td></tr><tr><td>b1_1_Mg_NRC0</td><td>0.54</td><td>0.73</td><td>1-893/893</td><td>-18</td></tr><tr><td>b1_3_Oe_NRC0</td><td>0.68</td><td>0.81</td><td>1-890/890</td><td>-18</td></tr><tr><td>b1_4_Sp_NRC0</td><td>0.54</td><td>0.72</td><td>1-889/889</td><td>-18</td></tr><tr><td>REF_Sly_NRC0</td><td>0.69</td><td>0.83</td><td>1-887/887</td><td>-18</td></tr></table>
+<h3>Construct protein</h3><pre>   1 MADAVVGFLL ENLKELLLYH TDLIYGVKDQ VESLHKELSL MQAFLKDSRE KRYESEYVRE
+  61 VVRQITDVAY EAEDIIDSFI VNAAMHKSRN TMKKMLHLFD NASLLRSVAR EIESIRAKVK
+ 121 EIYDNKMFGI VSMSEREPSR RGKRRRRPPV VEEANVVGFD QEAETIISRL TQGPDFLEVV
+ 181 SIIGMGGLGK TTLARKVYVD PAIEYHFYLR AWIYVSQEYN RRDVFLGVLE SLRVVNDQMF
+ 241 KMSDDGLAEE LCRQLKNNRY LIVIDDVWTR EAWDDIRVPF PDTNTGSRIL LTSRNREVAL
+ 301 QANPGSPPHN LRFLTDDESW ELLRHKAFRK ESCPPELERL GKQIARKCYG LPLAIVVIAG
+ 361 LLLKREKTRD WWRRVGESVS TFVAKDPEQC MEVLALSYRH LPDHLKVCFI YFGIFPEDSE
+ 421 IPVWKLLRLW VAEGFVQENG QECLEDLAEE YLEDLVDRNL VLVAKKSSNG RIKTCRIHDM
+ 481 LRDLCVKEGA EQKFLQVIKG SGQMPFSTSP SQTYHRRLCI HSNVLDFILS KPAGTHVRSL
+ 541 LCLVSEEKSV PRQHTSFINE AFGLVRVLDV MSISFPRFPT EIVHLVHLRF VALYGDFKIL
+ 601 PASISNLWNL QTVIIRTMRR ELNIQADIWK MLQLRHLHTN GICFLQGPPA QTRRNYEDPF
+ 661 VRRNILTIST ISPDSCTENI LARTPNLRKL AIRGKMITLV EEKAGSSMFD ILAKLDHLES
+ 721 LKLWNDAFPL DPSKCIVPYL PQSYKFPPNL KKLTLSDTFL EWEHMSTLGT LPNLEVLKLK
+ 781 DYAFKGSEWE PLDGGFRVLR VLHIGRTDLV RWEASGHHFP RLEDVVFRLC SALDVIPVGL
+ 841 AEVSALRNME LHWPKATAAN SARFIQSQKI KMQQELGLVN ASFKLTIFPP DVGLASN</pre>
+<h3>Genomic sequence (transcript orientation; EXONS bold capitals, introns lowercase, flanks grey)</h3><details><summary>show sequence</summary><pre><span class="n">ObP1.0ch08B:31428417  </span> <span class="f">tctcccatttcacttgcatttgttttcaacgtgtggaaggattataaaaagtgatattagctagctagcttgttaattgcatttttgtaattgcagtgat</span>
+<span class="n">ObP1.0ch08B:31428517  </span> <span class="e">ATGGCTGATGCAGTTGTGGGATTTCTTTTGGAAAATCTCAAGGAGCTGCTACTTTACCACACAGATCTCATCTATGGAGTGAAGGACCAAGTTGAGTCTC</span>
+<span class="n">ObP1.0ch08B:31428617  </span> <span class="e">TCCACAAGGAACTCAGCTTAATGCAAGCATTCCTCAAAGACTCGAGAGAGAAGCGATATGAATCCGAATATGTTAGGGAAGTGGTCAGACAGATCACAGA</span>
+<span class="n">ObP1.0ch08B:31428717  </span> <span class="e">TGTCGCCTACGAGGCTGAGGACATCATCGATTCCTTCATAGTCAATGCTGCCATGCACAAATCCAGAAACACCATGAAGAAAATGTTGCACCTCTTTGAC</span>
+<span class="n">ObP1.0ch08B:31428817  </span> <span class="e">AATGCATCACTTCTCCGCAGCGTTGCAAGAGAAATCGAGTCCATAAGGGCAAAAGTCAAGGAGATTTACGACAACAAGATGTTTGGGATAGTGAGCATGT</span>
+<span class="n">ObP1.0ch08B:31428917  </span> <span class="e">CCGAAAGGGAGCCCTCTCGTAGAGGAAAACGGAGGAGGAGACCCCCTGTAGTGGAGGAAGCAAATGTCGTGGGCTTCGACCAAGAGGCCGAAACCATAAT</span>
+<span class="n">ObP1.0ch08B:31429017  </span> <span class="e">CTCACGTCTCACTCAAGGCCCCGATTTTCTTGAGGTTGTGTCAATCATTGGCATGGGAGGGCTCGGGAAAACAACACTGGCTAGGAAGGTTTACGTCGAT</span>
+<span class="n">ObP1.0ch08B:31429117  </span> <span class="e">CCTGCAATAGAGTATCACTTCTATCTTCGCGCGTGGATATATGTGTCTCAAGAATACAATAGAAGGGATGTGTTTCTTGGAGTTTTAGAATCTTTACGTG</span>
+<span class="n">ObP1.0ch08B:31429217  </span> <span class="e">TAGTGAATGACCAAATGTTTAAAATGAGTGATGATGGGTTGGCTGAGGAGCTGTGCAGGCAGTTAAAAAACAACAGATACCTTATTGTGATAGACGACGT</span>
+<span class="n">ObP1.0ch08B:31429317  </span> <span class="e">ATGGACTAGAGAAGCTTGGGATGACATTAGAGTGCCGTTTCCAGACACCAACACGGGGAGTAGAATATTGCTAACAAGCCGAAACAGAGAGGTGGCGTTG</span>
+<span class="n">ObP1.0ch08B:31429417  </span> <span class="e">CAGGCTAATCCGGGCAGCCCTCCTCACAATCTGCGTTTCCTAACTGATGATGAAAGTTGGGAACTGCTTCGACACAAGGCCTTCCGAAAGGAGAGCTGCC</span>
+<span class="n">ObP1.0ch08B:31429517  </span> <span class="e">CTCCTGAGCTGGAGAGGCTTGGAAAGCAGATTGCAAGAAAATGTTATGGTCTTCCACTTGCGATTGTGGTTATAGCAGGGCTGCTTTTGAAGAGGGAAAA</span>
+<span class="n">ObP1.0ch08B:31429617  </span> <span class="e">GACTCGCGATTGGTGGAGGAGAGTCGGTGAGAGTGTCAGCACGTTTGTTGCTAAAGATCCGGAGCAATGCATGGAAGTACTGGCACTGAGCTACAGACAT</span>
+<span class="n">ObP1.0ch08B:31429717  </span> <span class="e">TTACCGGATCATTTGAAGGTTTGTTTCATCTATTTTGGGATATTTCCTGAGGACTCCGAGATCCCAGTTTGGAAGTTGCTGAGGTTATGGGTGGCTGAAG</span>
+<span class="n">ObP1.0ch08B:31429817  </span> <span class="e">GATTCGTTCAAGAAAACGGGCAAGAATGCTTGGAGGACTTAGCCGAAGAGTATCTAGAGGATCTTGTCGACAGAAACTTAGTCTTGGTGGCAAAGAAGAG</span>
+<span class="n">ObP1.0ch08B:31429917  </span> <span class="e">CAGTAACGGAAGGATCAAAACATGCCGGATTCATGATATGCTGCGCGATCTCTGTGTCAAAGAAGGCGCGGAGCAGAAGTTCTTGCAGGTGATCAAGGGC</span>
+<span class="n">ObP1.0ch08B:31430017  </span> <span class="e">TCTGGACAGATGCCCTTCTCAACATCACCGTCTCAAACTTATCATCGACGTCTCTGCATCCATTCCAACGTGTTGGACTTCATTTTATCGAAGCCTGCTG</span>
+<span class="n">ObP1.0ch08B:31430117  </span> <span class="e">GGACCCACGTCCGCTCCTTGCTGTGTTTGGTCTCGGAAGAGAAGAGTGTGCCTAGACAACACACATCTTTCATAAATGAAGCATTCGGATTGGTGAGGGT</span>
+<span class="n">ObP1.0ch08B:31430217  </span> <span class="e">GTTAGATGTAATGTCCATTAGTTTCCCACGCTTCCCAACAGAGATCGTGCATCTCGTCCACCTCAGATTCGTGGCACTCTATGGCGATTTCAAGATTCTC</span>
+<span class="n">ObP1.0ch08B:31430317  </span> <span class="e">CCTGCTTCCATCTCCAACCTCTGGAATCTACAGACCGTCATCATAAGGACAATGCGGCGCGAGCTCAACATCCAAGCAGACATTTGGAAAATGTTGCAGT</span>
+<span class="n">ObP1.0ch08B:31430417  </span> <span class="e">TGAGGCACCTCCACACGAATGGGATATGTTTCTTGCAGGGGCCTCCTGCTCAAACACGAAGGAACTACGAGGACCCCTTTGTCCGAAGAAACATACTCAC</span>
+<span class="n">ObP1.0ch08B:31430517  </span> <span class="e">TATATCCACAATCTCCCCCGACAGCTGCACCGAGAACATTCTTGCGAGAACTCCCAATCTGAGAAAGCTGGCAATTCGCGGGAAGATGATCACACTTGTG</span>
+<span class="n">ObP1.0ch08B:31430617  </span> <span class="e">GAAGAAAAGGCAGGCAGCAGCATGTTTGACATTCTTGCCAAGCTAGACCATCTGGAGAGCTTGAAACTGTGGAACGATGCGTTCCCACTAGATCCTTCAA</span>
+<span class="n">ObP1.0ch08B:31430717  </span> <span class="e">AATGCATCGTGCCCTACCTCCCGCAGTCGTATAAGTTCCCACCAAACTTGAAGAAGTTAACTCTTTCGGACACGTTTCTTGAGTGGGAACACATGTCTAC</span>
+<span class="n">ObP1.0ch08B:31430817  </span> <span class="e">ACTAGGCACGCTGCCAAATCTGGAGGTGCTGAAGCTGAAAGACTATGCATTTAAGGGGAGTGAGTGGGAGCCACTCGACGGGGGGTTTCGTGTGCTGAGA</span>
+<span class="n">ObP1.0ch08B:31430917  </span> <span class="e">GTTTTGCACATTGGGAGGACTGATCTGGTTCGGTGGGAAGCTTCGGGGCATCACTTTCCTAGACTTGAAGATGTGGTTTTCAGGCTGTGTTCGGCCCTGG</span>
+<span class="n">ObP1.0ch08B:31431017  </span> <span class="e">ATGTGATCCCAGTGGGTTTAGCGGAGGTATCAGCATTAAGGAATATGGAGCTGCACTGGCCTAAGGCCACTGCTGCCAACTCTGCTAGATTCATTCAGAG</span>
+<span class="n">ObP1.0ch08B:31431117  </span> <span class="e">CCAGAAAATTAAGATGCAGCAAGAGCTTGGGTTGGTGAATGCTTCATTTAAGCTCACTATTTTTCCGCCAGATGTTGGTCTTGCATCAAACTAG</span><span class="f">aaatgc</span>
+<span class="n">ObP1.0ch08B:31431217  </span> <span class="f">agattcagaataatacaattaaatgagtctgcatggtaatttctcaatgtcaagactcaatttcgggttcacacacaatcaaagctagtaaaat</span></pre></details>
+<h2 id="b2_2_Ml_NRC0">b2_2_Ml_NRC0: Mimulus lewisii ML6G037900</h2>
+<table><tr><th>Genome file</th><td>Mimulus_lewisii_genome.fna</td></tr><tr><th>Locus</th><td>LF10_chr6:2368136-2371298, strand -</td></tr><tr><th>Construct covered by genome</th><td>residues 1-889 of 889</td></tr><tr><th>Genome translation vs construct</th><td>99.9% identical; 1 difference(s)</td></tr><tr><th>Start codon</th><td>ATG</td></tr><tr><th>Stop codon</th><td>TGA at LF10_chr6:2368136-2368138</td></tr></table>
+<div class="flag">In-frame STOP codon in the genome at residue 547 (TAA at LF10_chr6:2369165-2369167); the construct has E here. The construct differs from the genome at this codon.</div>
+<div class="ok"><b>Note:</b> Deliberate repair in the construct: the genome has TAA at residue 547 (LF10_chr6:2369165-2369167), inside the stretch the annotation treated as an intron. In the construct TAA was changed to GAA (Glu). Across 33 other NRC0 proteins the aligned residue is Glu in 27. M. guttatus, Sesamum and Olea also have Glu here. Whether the genomic stop is an assembly error, a polymorphism or a real lineage-specific stop is not known.</div>
+<h3>Exons (transcript order)</h3><table><tr><th>#</th><th>genomic start-end</th><th>length (nt)</th><th>CDS nt</th></tr><tr><td>1</td><td>2370858-2371298</td><td>441</td><td>1-441</td></tr><tr><td>2</td><td>2368136-2370364</td><td>2229</td><td>442-2670</td></tr></table>
+<h3>Introns</h3><table><tr><th>after exon</th><th>genomic</th><th>size (nt)</th><th>donor</th><th>acceptor</th><th>canonical</th><th>protein position</th></tr><tr><td>1</td><td>2370365-2370857</td><td>493</td><td>GT</td><td>AG</td><td>yes</td><td>after residue 147, phase 0</td></tr></table>
+<h3>Other NRC0 proteins aligned to the same locus</h3><table><tr><th>protein</th><th>identity</th><th>positive</th><th>aligned</th><th>3' end vs construct (nt)</th></tr><tr><td>b2_1_Ob_2_NRC0</td><td>0.56</td><td>0.73</td><td>1-891/897</td><td>-6</td></tr><tr><td>b2_3_Si_NRC0</td><td>0.84</td><td>0.92</td><td>1-892/892</td><td>+0</td></tr><tr><td>b2_4_Sa_NRC0</td><td>0.70</td><td>0.82</td><td>1-878/881</td><td>-21</td></tr><tr><td>b2_5_Am_NRC0</td><td>0.57</td><td>0.74</td><td>1-892/892</td><td>+0</td></tr><tr><td>b1_1_Mg_NRC0</td><td>0.90</td><td>0.95</td><td>1-893/893</td><td>+0</td></tr><tr><td>b1_2_Ob__1_NRC0</td><td>0.55</td><td>0.73</td><td>1-891/897</td><td>-6</td></tr><tr><td>b1_3_Oe_NRC0</td><td>0.55</td><td>0.72</td><td>1-890/890</td><td>+0</td></tr><tr><td>b1_4_Sp_NRC0</td><td>0.80</td><td>0.88</td><td>1-889/889</td><td>+0</td></tr><tr><td>REF_Sly_NRC0</td><td>0.57</td><td>0.73</td><td>1-887/887</td><td>+0</td></tr></table>
+<h3>Construct protein</h3><pre>   1 MADAAVEFLL ENLKQLLLYN AKLIFDIKDQ VEFLYNDLTL FKAFLKDSTE KRSKHEILKE
+  61 LVKQIRNVVY EAEDAIDSFV AQAAAHKARK PISRALHMFD YPAKLRNVAR EIGSIRSKVK
+ 121 DIYENKKFGF EIVNGGDGSD GGAKEKKAPV VEEDNVVGFE DEAEKVIDLL TGGSDELQVI
+ 181 SIVGMPGLGK TTLAKMIYRD PKIEFEFYSR AWVYVSQDYS RKELFLNILS NFTQLTDSMY
+ 241 KMNDENLAKE LYRFLEKGKY LIVMDDVWTE EAWNDLKIAF PKNNKRSRIL ITSRIKRVAK
+ 301 HANPNLEPHN LRFLTPDESW TLLQRKALGA ENCPEEFVRD GMHIARECQG LPLAIVVIGG
+ 361 ILLEKGTDWW EKVAKSVDAY IAMDEDRRVE NFIALSYNHL PYHLKACFIY FGMFPEDFEI
+ 421 PVWKLVRLWI AEGFIQQNQE MSWEDIAEEY LEDLVSRNLV MVGLRRSNGK IKTCRIHDML
+ 481 HEFCKKEASE ENFFQEIKRF DRGSYTSSNP ALEKYRRLCI HSRVLNYISS KPVGPRVRSF
+ 541 LCFSTEETIL PAEQNSSISG AFKLLRVLDA RSVIFTRFPT DFTQLVHLRY IVLSSNFKIL
+ 601 PAAISSLWNI QTLVVETSSR VLEIKADIWK MIQLRHVKTN ASTVLPGPLS KSWKSKDEVL
+ 661 MSGTLQTLST ISPESCTEDV FARAPNLKVL GIRGQLGKLL EIKNGGMLFD SLGKLSHLEN
+ 721 LKLLNDVFPR PPSEGRLSGG LPQRYKFPPN LRKLTLSDTL LEWKDMSTLG MLENLEVLKL
+ 781 KDNAFKGEWW QPEDGGFRAL RVLHIGRTDL VSWKSCGNHF PRLRHLFLRH CSNLSSLPLG
+ 841 FADVVCLQLV ELYCTNESVA ASARKIQQKK MEQSSKGNGF KLSVYPPDQ </pre>
+<h3>Genomic sequence (transcript orientation; EXONS bold capitals, introns lowercase, flanks grey)</h3><details><summary>show sequence</summary><pre><span class="n">LF10_chr6:2371398   </span> <span class="f">gtcaactctccaaaaacttcaccacagtattcgtttgttcacactatgtgaagctccggcgactaccaccaattggtcgacgaaaagccgcagagagacg</span>
+<span class="n">LF10_chr6:2371298   </span> <span class="e">ATGGCGGACGCCGCCGTCGAATTCCTGCTGGAGAATCTCAAACAACTGCTCCTCTACAACGCCAAACTGATCTTCGACATCAAAGACCAGGTCGAGTTCC</span>
+<span class="n">LF10_chr6:2371198   </span> <span class="e">TCTACAACGACCTCACCTTGTTCAAAGCTTTCCTCAAGGATTCCACCGAAAAGCGCAGCAAACACGAGATTTTGAAGGAGCTGGTGAAGCAGATCAGAAA</span>
+<span class="n">LF10_chr6:2371098   </span> <span class="e">CGTCGTGTACGAGGCGGAGGACGCCATCGATTCGTTCGTCGCCCAAGCGGCTGCGCACAAGGCTCGAAAACCCATTTCCAGAGCCCTCCACATGTTCGAT</span>
+<span class="n">LF10_chr6:2370998   </span> <span class="e">TATCCGGCGAAGCTTCGCAATGTTGCGAGGGAGATTGGGTCGATCCGGTCCAAGGTTAAGGATATTTACGAGAATAAGAAGTTTGGATTCGAAATCGTCA</span>
+<span class="n">LF10_chr6:2370898   </span> <span class="e">ATGGTGGCGATGGATCTGATGGAGGGGCAAAAGAGAAAAAG</span><span class="i">gtaaactcaaaagaggatgttgttttaatacttctagctatctgtgatcattcgataaa</span>
+<span class="n">LF10_chr6:2370798   </span> <span class="i">gttgaagtctttggtggtcatgaaaaaatcaacctcaaaaaaattgaaaatcatgatgtaactaattgctctcatattattgattaccttatttcacaac</span>
+<span class="n">LF10_chr6:2370698   </span> <span class="i">tcaaaattaactctttgtttaacaatgattttgaaaaatctgaatactagaaaacatttttatgtgtattttgtttaggagcaagtttaatgtatagaga</span>
+<span class="n">LF10_chr6:2370598   </span> <span class="i">tttcagtttatatgtatttccatgagaatgtcagcttccactttattgttcaactttagctcttgaataatggaggttttcagagacaaatagaaatata</span>
+<span class="n">LF10_chr6:2370498   </span> <span class="i">taatgactattttagtggaagataatatcattcaaatcaatttaatgtatgatttacgcgatacgatagataatttcagttcttagtaacagaaccaatt</span>
+<span class="n">LF10_chr6:2370398   </span> <span class="i">tttttgaactaagtcgttcttgattatgacacag</span><span class="e">GCTCCTGTTGTTGAAGAAGACAATGTCGTAGGTTTCGAAGACGAGGCAGAAAAAGTGATCGATCTT</span>
+<span class="n">LF10_chr6:2370298   </span> <span class="e">CTCACCGGAGGATCCGACGAACTACAAGTCATCTCGATCGTCGGCATGCCTGGTCTCGGTAAAACCACACTAGCCAAAATGATATACCGCGATCCCAAAA</span>
+<span class="n">LF10_chr6:2370198   </span> <span class="e">TCGAATTCGAATTCTACAGCCGAGCGTGGGTTTATGTTTCTCAAGACTACAGCAGAAAGGAACTGTTCCTCAATATCCTCAGCAATTTCACGCAACTCAC</span>
+<span class="n">LF10_chr6:2370098   </span> <span class="e">TGATTCAATGTACAAGATGAACGACGAAAATTTGGCTAAAGAGCTCTACAGATTCTTGGAGAAGGGAAAATATTTAATCGTTATGGATGACGTATGGACT</span>
+<span class="n">LF10_chr6:2369998   </span> <span class="e">GAGGAAGCGTGGAACGACCTCAAAATTGCCTTCCCTAAGAATAATAAACGGAGTAGAATACTTATAACTAGTCGTATCAAGAGAGTTGCTAAACACGCAA</span>
+<span class="n">LF10_chr6:2369898   </span> <span class="e">ACCCTAATTTAGAGCCTCATAATTTGCGGTTTTTAACTCCCGATGAGAGTTGGACATTGCTCCAAAGGAAGGCACTTGGTGCAGAGAATTGTCCCGAGGA</span>
+<span class="n">LF10_chr6:2369798   </span> <span class="e">GTTTGTGAGAGATGGTATGCATATAGCAAGAGAATGCCAAGGACTACCGCTTGCGATTGTGGTAATCGGTGGGATTCTTCTAGAAAAAGGTACCGATTGG</span>
+<span class="n">LF10_chr6:2369698   </span> <span class="e">TGGGAAAAGGTCGCTAAAAGCGTCGATGCGTATATTGCGATGGACGAGGACAGGCGTGTGGAAAATTTTATAGCTTTGAGTTATAATCACTTGCCGTACC</span>
+<span class="n">LF10_chr6:2369598   </span> <span class="e">ATTTGAAGGCGTGCTTTATCTACTTTGGGATGTTTCCGGAAGATTTCGAGATCCCCGTCTGGAAGCTCGTACGTCTCTGGATCGCCGAGGGTTTCATACA</span>
+<span class="n">LF10_chr6:2369498   </span> <span class="e">GCAGAATCAAGAAATGAGCTGGGAGGATATCGCAGAGGAGTACCTTGAAGATCTCGTCAGCAGAAATTTAGTGATGGTTGGACTGCGGAGATCGAACGGT</span>
+<span class="n">LF10_chr6:2369398   </span> <span class="e">AAGATCAAAACTTGTCGTATTCATGATATGCTGCACGAGTTCTGTAAGAAAGAAGCCTCGGAGGAGAATTTCTTCCAAGAGATAAAGCGTTTTGATCGAG</span>
+<span class="n">LF10_chr6:2369298   </span> <span class="e">GCAGCTATACGTCATCGAATCCTGCTTTGGAGAAGTACCGTCGATTATGCATTCACTCCCGTGTGTTGAACTATATCTCTTCAAAACCAGTGGGCCCCAG</span>
+<span class="n">LF10_chr6:2369198   </span> <span class="e">AGTTCGTTCATTCCTTTGTTTCTCGACCGAATAAACTATCTTGCCGGCCGAGCAAAATTCGTCGATTTCCGGGGCGTTTAAACTGCTTAGAGTGTTGGAC</span>
+<span class="n">LF10_chr6:2369098   </span> <span class="e">GCTCGCTCTGTAATTTTCACCCGTTTTCCGACGGATTTTACTCAATTGGTTCACTTGAGGTACATTGTTCTTTCGAGCAACTTCAAGATTTTGCCTGCGG</span>
+<span class="n">LF10_chr6:2368998   </span> <span class="e">CGATCTCGAGCCTGTGGAACATTCAAACACTAGTCGTCGAAACATCTTCACGGGTTCTTGAAATTAAAGCCGACATATGGAAGATGATTCAATTGAGGCA</span>
+<span class="n">LF10_chr6:2368898   </span> <span class="e">CGTGAAAACGAACGCCTCAACGGTTTTGCCAGGCCCACTTTCGAAGTCGTGGAAGAGTAAAGACGAGGTCTTGATGAGCGGGACCCTACAAACACTTTCA</span>
+<span class="n">LF10_chr6:2368798   </span> <span class="e">ACAATATCGCCCGAAAGCTGCACCGAGGACGTTTTCGCCCGGGCCCCTAATTTAAAAGTATTGGGCATTCGGGGGCAATTAGGTAAACTCCTCGAGATAA</span>
+<span class="n">LF10_chr6:2368698   </span> <span class="e">AAAACGGGGGTATGTTGTTCGATAGTTTGGGGAAGTTAAGCCATCTCGAAAATTTGAAGCTGTTAAACGATGTTTTCCCTCGTCCACCTTCTGAGGGGCG</span>
+<span class="n">LF10_chr6:2368598   </span> <span class="e">TTTGAGTGGCGGCCTTCCGCAGAGGTACAAGTTTCCTCCGAATCTGAGGAAGCTGACTCTGTCCGATACTTTGCTGGAGTGGAAAGACATGTCTACCCTT</span>
+<span class="n">LF10_chr6:2368498   </span> <span class="e">GGGATGTTGGAGAACCTCGAGGTGCTTAAGTTAAAGGACAATGCGTTTAAGGGGGAGTGGTGGCAGCCGGAGGATGGGGGTTTTAGAGCTTTGAGGGTTT</span>
+<span class="n">LF10_chr6:2368398   </span> <span class="e">TGCATATCGGGAGGACTGATTTGGTTTCTTGGAAATCTTGTGGTAACCACTTTCCTAGGTTGAGACATCTTTTTCTCAGACATTGTAGTAACCTTTCGTC</span>
+<span class="n">LF10_chr6:2368298   </span> <span class="e">GCTACCTTTGGGTTTTGCTGATGTTGTGTGCCTGCAATTAGTGGAACTTTACTGTACGAATGAATCGGTGGCTGCCTCTGCTCGAAAAATTCAGCAGAAA</span>
+<span class="n">LF10_chr6:2368198   </span> <span class="e">AAGATGGAGCAGAGTAGCAAAGGGAATGGATTTAAGCTCTCTGTTTATCCTCCGGATCAGTGA</span><span class="f">tctttgtttgattgtgtgctcattactactttgacag</span>
+<span class="n">LF10_chr6:2368098   </span> <span class="f">gtgagtgaaactttagctgttattacaccttttgaaacttgagaatttttttttttaattcga</span></pre></details>
+<h2 id="b2_3_Si_NRC0">b2_3_Si_NRC0: Sesamum indicum XP_011070823.1</h2>
+<table><tr><th>Genome file</th><td>Sesamum_indicum_genome.fna</td></tr><tr><th>Locus</th><td>NC_026146.1:16243875-16247413, strand +</td></tr><tr><th>Construct covered by genome</th><td>residues 1-892 of 892</td></tr><tr><th>Genome translation vs construct</th><td>100.0% identical; 0 difference(s)</td></tr><tr><th>Start codon</th><td>ATG</td></tr><tr><th>Stop codon</th><td>TAA at NC_026146.1:16247411-16247413</td></tr></table>
+<div class="ok">Genome encodes the construct exactly: same protein, in frame, with a stop codon.</div>
+<h3>Exons (transcript order)</h3><table><tr><th>#</th><th>genomic start-end</th><th>length (nt)</th><th>CDS nt</th></tr><tr><td>1</td><td>16243875-16244315</td><td>441</td><td>1-441</td></tr><tr><td>2</td><td>16245176-16247413</td><td>2238</td><td>442-2679</td></tr></table>
+<h3>Introns</h3><table><tr><th>after exon</th><th>genomic</th><th>size (nt)</th><th>donor</th><th>acceptor</th><th>canonical</th><th>protein position</th></tr><tr><td>1</td><td>16244316-16245175</td><td>860</td><td>GT</td><td>AG</td><td>yes</td><td>after residue 147, phase 0</td></tr></table>
+<h3>Other NRC0 proteins aligned to the same locus</h3><table><tr><th>protein</th><th>identity</th><th>positive</th><th>aligned</th><th>3' end vs construct (nt)</th></tr><tr><td>b2_2_Ml_NRC0</td><td>0.85</td><td>0.92</td><td>1-889/889</td><td>+0</td></tr><tr><td>b2_4_Sa_NRC0</td><td>0.69</td><td>0.83</td><td>1-878/881</td><td>-21</td></tr><tr><td>b1_1_Mg_NRC0</td><td>0.82</td><td>0.92</td><td>1-893/893</td><td>+0</td></tr><tr><td>b1_4_Sp_NRC0</td><td>0.82</td><td>0.90</td><td>1-889/889</td><td>+0</td></tr></table>
+<h3>Construct protein</h3><pre>   1 MADAAVEFLL ENLKQLLLYN ANLILDIKVQ VEFLYNDLSL FKAFLKDSTE KRSKHETLKE
+  61 LVKQIRDVVY EAEDAIDTFV AHAAVHKARK HIEKAFHIFD YPAKLRSVAK DIEQIRAKVK
+ 121 DIYENKKFGF EALHVGDGAD RGTKEKKPPI VEEDNVVGFE DEAEKVINLL TGGSDELEVI
+ 181 SIVGMPGLGK TTLAKMIYRD PKIEYEFYSR AWIYISQDYS RKEVFLNILS NFTQLTDSMY
+ 241 KMNDENLAKE LCRILEKGKY LIVMDDVWSE EAWNDLKVAF PKNNKRSRIL ITSRIKRVAR
+ 301 HANPSREPHN LRFLTPDESW RLLQRRALGA ENCPEELVKD GKHIANECRG LPLAIVVIGG
+ 361 ILLQKGTDWW EQVAKSVDAY IAMDQEKRMD NFIALSYNHL PYHLKACFIY FGMFPEDCEI
+ 421 PVWKLVRLWI AEGFIQQKEE MSLEDIGEEY LEDLVNRNLV MVGLYRSNGK IKTCRIHDML
+ 481 HEFCTKEAKE ENFFQEIKNF DQCTYMSSNP ALERYRRLCI HSRVLNYIST KPVGPRVRSF
+ 541 LCFSNEETIL QAEHISSIPG AFKLLRVLDA KSIIFTRFPT DLTQLVHLRY IVLSSNFKVL
+ 601 PVAFSSLWNI QTLVIVTSSR TLEIKADIWK MIQLRHLKTN ASTALPGPLS KSRKSKDDAL
+ 661 MIGSLQTLST VSPESCTEDV FARAPNLKVL GIRGQLAKLL ENKSGSMLFD SLGKLSHLEN
+ 721 LKLLNDVFPR PPSEGKLTNL PQRYKFPPKL KKLTLSDTLL DWNDMSTLGM LENLEILKLK
+ 781 DNAFKGEWWQ PEDGGFRALR ILHIGRSDLV SWNASARHFP RLKHLFIKHC SSLEALPSGF
+ 841 ADISSLQLVE LYCTTRSAAA SARIIQEKKK QMQVEQSTRG TGFKLSIYPP DQ</pre>
+<h3>Genomic sequence (transcript orientation; EXONS bold capitals, introns lowercase, flanks grey)</h3><details><summary>show sequence</summary><pre><span class="n">NC_026146.1:16243775  </span> <span class="f">caaaaacttcaatcccaaattcccattccattgtctgaaactccagcatgtagaagttccggggaacaataagtgtttgaagaagagccgctgagatacg</span>
+<span class="n">NC_026146.1:16243875  </span> <span class="e">ATGGCGGACGCCGCTGTCGAATTTCTACTGGAGAACCTCAAGCAGCTGCTTCTCTACAACGCCAACCTGATTCTCGACATCAAGGTCCAGGTTGAGTTCC</span>
+<span class="n">NC_026146.1:16243975  </span> <span class="e">TGTACAACGATCTCAGCTTGTTCAAAGCTTTCCTCAAGGACTCCACGGAGAAGCGCAGCAAGCATGAGACTTTGAAGGAACTGGTGAAGCAGATCAGAGA</span>
+<span class="n">NC_026146.1:16244075  </span> <span class="e">CGTGGTTTACGAGGCTGAAGATGCCATTGATACGTTTGTGGCCCACGCGGCTGTGCACAAGGCCCGGAAGCATATCGAGAAAGCTTTCCACATATTCGAT</span>
+<span class="n">NC_026146.1:16244175  </span> <span class="e">TATCCGGCGAAGCTCCGGAGCGTGGCCAAGGATATTGAGCAGATCAGGGCAAAGGTGAAGGATATTTATGAGAACAAGAAGTTTGGGTTTGAAGCTCTCC</span>
+<span class="n">NC_026146.1:16244275  </span> <span class="e">ACGTTGGTGATGGAGCTGACAGAGGAACTAAAGAGAAAAAG</span><span class="i">gtaaagcaaaaagttttaatagaggccttgcctttctctttgctatctactgtcaagca</span>
+<span class="n">NC_026146.1:16244375  </span> <span class="i">tggagctagttgtgtttgatttttcaatgttgcatctggattttttaagtctgatgatggtttactaagtttagatttttgagatcatgtcatatgtttg</span>
+<span class="n">NC_026146.1:16244475  </span> <span class="i">tgtatatcaacacatagatatcttcaaatggtatttttgagcatagtagaagttttgttggtcatcatgcaaagtcaactgcgtgaaccaataaagcatg</span>
+<span class="n">NC_026146.1:16244575  </span> <span class="i">atggaatacacttgttctggtaccgttatctttccggaggactctaagttctttgtttaactgtagtgttgaaaaatctgattatcttacaatctttttg</span>
+<span class="n">NC_026146.1:16244675  </span> <span class="i">gaggagacaacagtattttcatgtgtcccggaacaagaacttcgacttaacatctactgctgctcctgtggctgccactcgacattcactaagacatgtt</span>
+<span class="n">NC_026146.1:16244775  </span> <span class="i">cttttctaactgaacactggggaaattattttcatgcacaagattttgataaagatattgatcatttgctgataaacatttgaggtctacttgtagggtt</span>
+<span class="n">NC_026146.1:16244875  </span> <span class="i">ttactcacctattgtcatccattgccatgagaatgttggtaatcagttttatgttttcgttcctcattcgatattcagattaaagctcagttaagctctt</span>
+<span class="n">NC_026146.1:16244975  </span> <span class="i">gtcttcagtataccaaagtcttattggacgccccttgagtttccttgtgaacgattttgacatatttagagtattggagatgaacattgaaatacatcag</span>
+<span class="n">NC_026146.1:16245075  </span> <span class="i">gactgttgtgctctgaagtttacattattcatcttatattatatatgcattatcttgtcattttcatttcatggtctaagtttttcttcactatgatgca</span>
+<span class="n">NC_026146.1:16245175  </span> <span class="i">g</span><span class="e">CCTCCTATAGTTGAAGAAGACAATGTTGTGGGTTTTGAAGATGAGGCAGAAAAAGTGATCAATCTTCTCACTGGAGGATCTGATGAACTAGAAGTTATC</span>
+<span class="n">NC_026146.1:16245275  </span> <span class="e">TCAATTGTTGGGATGCCTGGCCTTGGTAAGACAACACTGGCTAAAATGATTTATCGTGATCCCAAAATTGAATATGAGTTCTATAGTCGTGCATGGATTT</span>
+<span class="n">NC_026146.1:16245375  </span> <span class="e">ATATTTCTCAAGATTATAGCAGAAAGGAAGTCTTCCTTAATATTCTGAGTAATTTCACCCAACTTACTGATTCCATGTATAAGATGAATGATGAAAATTT</span>
+<span class="n">NC_026146.1:16245475  </span> <span class="e">GGCTAAAGAGCTCTGTAGAATTTTGGAGAAAGGAAAATATTTGATCGTCATGGATGATGTTTGGAGCGAAGAGGCCTGGAATGATCTCAAGGTTGCCTTC</span>
+<span class="n">NC_026146.1:16245575  </span> <span class="e">CCTAAGAACAACAAGCGGAGTAGAATATTGATAACTAGTCGTATTAAGAGAGTTGCTAGGCATGCTAATCCCAGCAGGGAACCTCATAATTTGCGTTTTC</span>
+<span class="n">NC_026146.1:16245675  </span> <span class="e">TAACGCCTGATGAGAGTTGGAGGTTACTCCAAAGAAGGGCACTAGGTGCAGAGAACTGCCCGGAGGAGTTAGTTAAAGACGGAAAGCATATAGCCAATGA</span>
+<span class="n">NC_026146.1:16245775  </span> <span class="e">ATGTCGTGGGCTACCACTTGCAATAGTGGTAATTGGAGGGATTCTGCTACAAAAAGGAACAGACTGGTGGGAGCAAGTTGCTAAAAGTGTTGATGCATAT</span>
+<span class="n">NC_026146.1:16245875  </span> <span class="e">ATTGCCATGGACCAGGAGAAACGTATGGACAATTTTATAGCTCTAAGTTACAATCACCTACCTTACCATTTAAAAGCATGCTTTATCTACTTCGGGATGT</span>
+<span class="n">NC_026146.1:16245975  </span> <span class="e">TCCCTGAAGACTGTGAGATTCCAGTGTGGAAACTGGTTCGCTTGTGGATTGCTGAGGGGTTCATACAGCAGAAGGAGGAAATGAGCTTGGAGGACATTGG</span>
+<span class="n">NC_026146.1:16246075  </span> <span class="e">AGAGGAGTACTTAGAGGATCTTGTCAACAGGAATTTAGTGATGGTAGGACTGTACAGATCAAATGGTAAAATTAAAACATGCCGTATTCATGACATGCTG</span>
+<span class="n">NC_026146.1:16246175  </span> <span class="e">CATGAATTTTGCACGAAGGAAGCGAAAGAAGAGAACTTTTTCCAAGAAATTAAGAATTTTGATCAATGTACCTACATGTCTTCCAACCCTGCCTTAGAAA</span>
+<span class="n">NC_026146.1:16246275  </span> <span class="e">GGTACCGTCGCCTTTGCATTCATTCCCGTGTTTTGAACTACATTTCCACAAAACCAGTTGGTCCACGTGTTCGTTCCTTCTTGTGTTTCTCCAATGAGGA</span>
+<span class="n">NC_026146.1:16246375  </span> <span class="e">AACAATCTTACAAGCAGAGCACATTTCATCCATCCCTGGAGCATTTAAACTGCTTAGAGTATTAGATGCTAAATCTATCATTTTCACGCGTTTCCCAACT</span>
+<span class="n">NC_026146.1:16246475  </span> <span class="e">GATCTTACTCAACTGGTTCATTTGAGGTATATTGTTCTTTCTAGTAATTTCAAGGTTCTACCTGTGGCCTTCTCCTCCCTCTGGAATATTCAAACTCTTG</span>
+<span class="n">NC_026146.1:16246575  </span> <span class="e">TCATTGTAACATCTTCACGTACCCTTGAAATTAAAGCAGACATATGGAAGATGATTCAGTTAAGACACTTAAAAACAAATGCATCCACAGCTTTGCCAGG</span>
+<span class="n">NC_026146.1:16246675  </span> <span class="e">TCCTCTTTCCAAATCAAGAAAAAGTAAAGATGATGCTCTGATGATTGGGAGCCTACAAACACTTTCGACTGTATCACCTGAAAGTTGCACGGAAGATGTG</span>
+<span class="n">NC_026146.1:16246775  </span> <span class="e">TTTGCTCGGGCTCCTAACCTGAAAGTTTTGGGCATTCGTGGTCAGTTGGCTAAACTTCTGGAAAACAAGAGCGGAAGTATGTTGTTTGATAGTTTGGGGA</span>
+<span class="n">NC_026146.1:16246875  </span> <span class="e">AATTGAGTCATCTTGAAAATTTAAAGCTACTGAACGATGTATTTCCTCGCCCACCTTCTGAAGGAAAATTGACTAACCTTCCGCAGAGGTATAAATTTCC</span>
+<span class="n">NC_026146.1:16246975  </span> <span class="e">TCCAAAGCTGAAGAAACTTACTTTATCGGATACCTTACTTGATTGGAATGACATGTCGACCCTGGGAATGTTGGAAAACCTTGAAATCCTTAAATTGAAA</span>
+<span class="n">NC_026146.1:16247075  </span> <span class="e">GATAATGCATTCAAAGGGGAGTGGTGGCAGCCGGAGGATGGGGGTTTCCGAGCTCTCAGAATTTTGCATATTGGAAGGAGTGACTTAGTTTCTTGGAATG</span>
+<span class="n">NC_026146.1:16247175  </span> <span class="e">CTTCGGCTCGTCACTTTCCCAGACTTAAACATCTTTTTATTAAACATTGCAGTAGCCTTGAAGCACTCCCATCAGGTTTTGCAGATATTTCAAGCCTCCA</span>
+<span class="n">NC_026146.1:16247275  </span> <span class="e">GCTAGTGGAACTCTACTGCACCACCAGATCAGCAGCTGCTTCTGCTAGAATAATTCAGGAGAAGAAAAAACAGATGCAAGTCGAGCAAAGCACAAGAGGC</span>
+<span class="n">NC_026146.1:16247375  </span> <span class="e">ACCGGATTTAAGCTGTCTATTTATCCCCCAGATCAATAA</span><span class="f">tctgagctccagcatttctagtctgacaggtaattgaagcttttttcagctgatttatacg</span>
+<span class="n">NC_026146.1:16247475  </span> <span class="f">cctaatgaagccaggaccttctatgaatcttagccgtgt</span></pre></details>
+<h2 id="b2_4_Sa_NRC0">b2_4_Sa_NRC0: Striga asiatica GER29871.1</h2>
+<table><tr><th>Genome file</th><td>Striga_asiatica_genome.fna</td></tr><tr><th>Locus</th><td>scaffold14:549066-553374, strand -</td></tr><tr><th>Construct covered by genome</th><td>residues 1-881 of 881</td></tr><tr><th>Genome translation vs construct</th><td>99.9% identical; 1 difference(s)</td></tr><tr><th>Start codon</th><td>ATG</td></tr><tr><th>Stop codon</th><td>TAG at scaffold14:549066-549068</td></tr></table>
+<div class="flag">Residue 878: the assembly has an ambiguous base in the codon (TCN at scaffold14:549078-549080); construct S is consistent with it.</div>
+<div class="flag">C-terminus differs from most other NRC0 proteins: orthologs align up to the 3&#x27; end -15,-24,-39,-48 nt earlier than this construct (see C-terminal table).</div>
+<div class="ok"><b>Note:</b> The gene is a valid ORF with three exons, canonical introns and a stop. A search of 2.6 kb downstream found no alternative last exon encoding the conserved YPPD tail (10 candidates, none with YPPD). The last 6 residues differ from all other NRC0 proteins; only RNA-seq could show whether this is real divergence.</div>
+<h3>Exons (transcript order)</h3><table><tr><th>#</th><th>genomic start-end</th><th>length (nt)</th><th>CDS nt</th></tr><tr><td>1</td><td>552925-553374</td><td>450</td><td>1-450</td></tr><tr><td>2</td><td>550940-551815</td><td>876</td><td>451-1326</td></tr><tr><td>3</td><td>549066-550385</td><td>1320</td><td>1327-2646</td></tr></table>
+<h3>Introns</h3><table><tr><th>after exon</th><th>genomic</th><th>size (nt)</th><th>donor</th><th>acceptor</th><th>canonical</th><th>protein position</th></tr><tr><td>1</td><td>551816-552924</td><td>1109</td><td>GT</td><td>AG</td><td>yes</td><td>after residue 150, phase 0</td></tr><tr><td>2</td><td>550386-550939</td><td>554</td><td>GT</td><td>AG</td><td>yes</td><td>after residue 442, phase 0</td></tr></table>
+<h3>Other NRC0 proteins aligned to the same locus</h3><table><tr><th>protein</th><th>identity</th><th>positive</th><th>aligned</th><th>3' end vs construct (nt)</th></tr><tr><td>b2_1_Ob_2_NRC0</td><td>0.53</td><td>0.70</td><td>1-869/897</td><td>-48</td></tr><tr><td>b2_2_Ml_NRC0</td><td>0.70</td><td>0.82</td><td>1-882/889</td><td>-15</td></tr><tr><td>b2_3_Si_NRC0</td><td>0.69</td><td>0.83</td><td>1-885/892</td><td>-15</td></tr><tr><td>b2_5_Am_NRC0</td><td>0.53</td><td>0.72</td><td>1-877/892</td><td>-24</td></tr><tr><td>b1_1_Mg_NRC0</td><td>0.70</td><td>0.83</td><td>1-886/893</td><td>-15</td></tr><tr><td>b1_2_Ob__1_NRC0</td><td>0.53</td><td>0.70</td><td>1-869/897</td><td>-48</td></tr><tr><td>b1_3_Oe_NRC0</td><td>0.53</td><td>0.72</td><td>1-867/890</td><td>-48</td></tr><tr><td>b1_4_Sp_NRC0</td><td>0.69</td><td>0.81</td><td>1-877/889</td><td>-24</td></tr><tr><td>REF_Sly_NRC0</td><td>0.52</td><td>0.71</td><td>1-871/887</td><td>-39</td></tr></table>
+<h3>Construct protein</h3><pre>   1 MADAAVEFLL VNLKQLLLYN AGLIDGVKDQ VEYLYNDLSF FKAFLKDFAE SHRRQQNQVL
+  61 KELVKQIRNV VFEAEDAVDE FVAHKAEHKA RKPIEKALHM FDYPAKLRQL AREIEGIRSK
+ 121 VKDIYDNKWY GLGVGVGIND GPDKASKVKK PPIVEEDNVV GFEDEANKVI KLLTEGPAEL
+ 181 QVVSIIGMPG LGKTTLAKMI YRDRDISYEF YSRAWAYVSQ DYSRREVFLS ILASITRVTD
+ 241 TTNKMNDEQL ATEIRRTLDQ NKYLVVLDDV WSEEAWNDLK PAFPRNSRGS RVLITSRMRK
+ 301 VAKHANPSSE PHNLRFLTSD ESWQLLRRKA LGSEECPDEL VRDGRHIADE CKGLPLAVVV
+ 361 IGGILLEKGT EWWERVAKSV DAFISMDEQK RVDSFIDMSY NHLPYHLKAC FLYFGMFPED
+ 421 FEIPVWRLVR LWIAEGFVQE NEDMILEDIG EEYLEDLVSR NLVMVGRLKP NGKIKTCRVH
+ 481 DVLREFCKKE AAEEKLFHEI RRFDSVPALD GLRSRRLSIH SRVLDYISSG PAGPHIRSFL
+ 541 SFSPDETPLP PEHVSSIPAA FKLLRVLDAR TLIFPRFPTG LAHLVHLRLL VLSIGSKILP
+ 601 STLSSLWNLQ TLIVHTSSRT LEVKADLWKM IQLRHVKTNA STSLPGPLSK SRKKNDATIM
+ 661 VGGLQTLSAI SPDSCTDDVF ARAPGLKSLG IRGQLSKLME VRGVGFDSLG KLGHLESLKL
+ 721 LNDVFPRPPS EARLTGLPGT YKFPPKLRKL TLSDTLLEWK EMATVGMLEN LVTLKLKDNA
+ 781 FEGETWRAAD GGFRGLRFLQ MGRLNLVRWH ATGNQFPRLK SLCVRHCGSL EGLPLGLGDV
+ 841 SSLQTIDLYC TTVSAAASGR RIEEVKRSGG GGNGFRLSCV L </pre>
+<h3>Genomic sequence (transcript orientation; EXONS bold capitals, introns lowercase, flanks grey)</h3><details><summary>show sequence</summary><pre><span class="n">scaffold14:553474    </span> <span class="f">aaatgagactcaccccacgaaatttcaaaaataaaggaaaaaaaaaaatcaagtctccggcagcccaccacctgctcgacgaaattcctcatcgagagcc</span>
+<span class="n">scaffold14:553374    </span> <span class="e">ATGGCCGACGCCGCCGTGGAGTTCCTCCTGGTAAACCTAAAGCAGCTCCTCCTGTACAACGCGGGCCTAATCGACGGGGTGAAGGACCAGGTGGAGTACC</span>
+<span class="n">scaffold14:553274    </span> <span class="e">TTTACAACGACCTCAGCTTCTTCAAGGCCTTCCTCAAGGACTTCGCCGAGAGCCACCGGCGGCAGCAGAACCAGGTGCTGAAGGAGCTGGTCAAGCAGAT</span>
+<span class="n">scaffold14:553174    </span> <span class="e">CCGTAACGTGGTCTTCGAGGCCGAGGACGCCGTCGACGAGTTCGTGGCCCACAAGGCCGAGCACAAGGCCCGCAAGCCCATCGAGAAGGCTCTGCACATG</span>
+<span class="n">scaffold14:553074    </span> <span class="e">TTCGATTATCCGGCCAAGCTCAGGCAACTGGCCAGGGAGATTGAGGGGATTCGGTCCAAGGTCAAGGATATCTACGACAACAAGTGGTACGGGTTAGGTG</span>
+<span class="n">scaffold14:552974    </span> <span class="e">TCGGGGTTGGAATCAACGATGGACCCGACAAGGCCTCCAAGGTTAAAAAG</span><span class="i">gtaaaattaaacttgattttggaaaagagccactaatcgagatcgagctc</span>
+<span class="n">scaffold14:552874    </span> <span class="i">agctatagaaagttatatacataaaaattatctttgagctaagttgagctgacttgataactaaacaagctttgatcaacgagtccgagtccgagctgtg</span>
+<span class="n">scaffold14:552774    </span> <span class="i">ctcactcgttttgtttaatagctctattcttgtgatcacaattttggtctttgagtttgtagattacttttgaatgtttttcttagtgcgagtcttttgg</span>
+<span class="n">scaffold14:552674    </span> <span class="i">aggtgaatttgattgttgtttgattggctcaaaattggtaaatttcaccgtctggggtttagccgtaggtccacacacattagtggtgtgtgaaaaccgg</span>
+<span class="n">scaffold14:552574    </span> <span class="i">tggaactgtgctgctcacaagaagtcagcttagcatccaaataaatatattgtttgacaaaaataaaacaatttcacttgaattgattaagagaatttcc</span>
+<span class="n">scaffold14:552474    </span> <span class="i">aacctgtagagattgaaaaagaaactaaaattagtgctcctatgaaaaatgatatttgcataatatgttagtgtgtcaaaggacaaaaaataatatgttt</span>
+<span class="n">scaffold14:552374    </span> <span class="i">gtgaaaccagaaatagttacggttcacaatccagatatttttgtgaaatataaatatggttgtagtctaaaaatcaaatcaaatatgtttgtgaaaatga</span>
+<span class="n">scaffold14:552274    </span> <span class="i">ttcaccaaatatggttgtagttagtttgttttacaatcttttccacacacatattatactacaacaatatttatattttacattgtaaaatgcatagtat</span>
+<span class="n">scaffold14:552174    </span> <span class="i">gtttgtgaaagtataaaaaatagagagttggcaaaatagagaatctgttggagttaaaacaatatatggtgatgaaaatataaggagggggaatttaggg</span>
+<span class="n">scaffold14:552074    </span> <span class="i">gggggtcaaatttggggagtttgacaaggaggctgctgttggagttagtttaaagagataactttaagagagtttgaaagtgagagtgttggagttggtc</span>
+<span class="n">scaffold14:551974    </span> <span class="i">ttatacaacattacccaatattctgtaaaacatggaatgtgaagtactatctaagcacgtatgcatcaaagttccaatctttcctagtccaatttcccca</span>
+<span class="n">scaffold14:551874    </span> <span class="i">caaagtaaaatttgtaaaaattttcatcatagtctctctcctccattttttttccacag</span><span class="e">CCTCCAATCGTCGAGGAAGACAACGTGGTCGGTTTCGAGGA</span>
+<span class="n">scaffold14:551774    </span> <span class="e">CGAAGCCAACAAAGTGATCAAACTCCTCACCGAGGGTCCCGCCGAGCTCCAAGTCGTCTCGATAATCGGCATGCCGGGCCTCGGCAAGACGACCCTCGCC</span>
+<span class="n">scaffold14:551674    </span> <span class="e">AAGATGATATACCGTGACCGTGACATCAGTTACGAGTTCTACAGCCGAGCTTGGGCCTACGTCTCTCAGGACTACAGCCGCAGGGAAGTCTTCCTCTCCA</span>
+<span class="n">scaffold14:551574    </span> <span class="e">TCCTCGCCTCCATCACCCGCGTCACGGACACAACCAACAAAATGAACGACGAGCAGCTGGCGACCGAGATCCGCCGCACGCTCGACCAGAATAAGTACCT</span>
+<span class="n">scaffold14:551474    </span> <span class="e">GGTCGTCCTTGACGACGTGTGGTCCGAGGAGGCCTGGAACGACCTCAAGCCCGCCTTCCCGAGAAACAGCAGGGGCAGCCGAGTACTGATCACGAGCCGC</span>
+<span class="n">scaffold14:551374    </span> <span class="e">ATGAGGAAAGTCGCCAAGCATGCCAACCCGAGCTCCGAGCCTCATAACCTTCGGTTCTTGACTTCTGACGAGAGCTGGCAGCTGCTTCGGAGGAAGGCTC</span>
+<span class="n">scaffold14:551274    </span> <span class="e">TTGGGTCGGAGGAATGTCCGGATGAGCTCGTGAGGGACGGGCGGCATATTGCGGACGAGTGCAAGGGACTCCCGCTGGCGGTGGTGGTGATCGGAGGTAT</span>
+<span class="n">scaffold14:551174    </span> <span class="e">TTTGCTCGAGAAGGGGACCGAATGGTGGGAGAGGGTGGCGAAGAGTGTGGATGCGTTTATTTCCATGGACGAGCAGAAGCGTGTGGATAGCTTCATAGAT</span>
+<span class="n">scaffold14:551074    </span> <span class="e">ATGAGCTACAATCACCTGCCGTACCACCTCAAAGCTTGCTTTCTCTACTTTGGGATGTTTCCGGAAGATTTCGAGATCCCCGTGTGGAGGCTTGTACGCC</span>
+<span class="n">scaffold14:550974    </span> <span class="e">TGTGGATTGCCGAGGGTTTCGTGCAGGAAAACGAG</span><span class="i">gtgctagccgcattttcaattttgtatgatacatatatatatataagggtaaaaattttgagctg</span>
+<span class="n">scaffold14:550874    </span> <span class="i">taaacgaaccgaaccgaaggttcgcgaacaaaagctcgttcgtgttcgacaaaagctcgttcgtttgttgatcgagccgagttcgaacagaaaattaggc</span>
+<span class="n">scaffold14:550774    </span> <span class="i">ttgtttaataatcgaacgaacactagctcgttcatgaacgttcaataacattcgtgaacgttaatttaatataattttattttattttttatatatctac</span>
+<span class="n">scaffold14:550674    </span> <span class="i">ataatatttttaataaaaaatataaaatataaaaatatttttattttatttttttattttcgagttcgaacgaacaaatttcgagttaatcaaacatatt</span>
+<span class="n">scaffold14:550574    </span> <span class="i">taaaaagtttatgtattaaattattcgaacacgaacgaactcgaactttgacgaacaattaaacgaaggagctcgaaaaataaacgaacgaacgaacatg</span>
+<span class="n">scaffold14:550474    </span> <span class="i">aacacgagctcgaacagcccaatctatctattcggttcttttacagcactaggtaaaatgaaatctcttcattttaaaaattcttttag</span><span class="e">GACATGATCCT</span>
+<span class="n">scaffold14:550374    </span> <span class="e">GGAGGATATCGGGGAGGAATACCTGGAGGATCTCGTGAGTCGGAACCTGGTGATGGTGGGACGATTGAAACCGAACGGCAAAATCAAGACTTGCCGCGTT</span>
+<span class="n">scaffold14:550274    </span> <span class="e">CACGACGTGCTCCGCGAGTTCTGCAAGAAGGAGGCAGCGGAGGAGAAGCTCTTCCACGAGATCAGGCGTTTCGATTCGGTCCCGGCCCTCGACGGCCTCC</span>
+<span class="n">scaffold14:550174    </span> <span class="e">GCAGCCGCCGCCTATCCATTCATTCCCGCGTGCTCGACTATATCTCGTCAGGGCCCGCGGGCCCGCACATCCGCTCCTTCCTCTCCTTCTCCCCCGACGA</span>
+<span class="n">scaffold14:550074    </span> <span class="e">GACTCCCCTCCCCCCCGAGCACGTCTCGTCCATCCCCGCCGCTTTCAAGCTCCTCCGCGTCTTGGACGCTCGCACGTTGATCTTCCCTCGATTCCCCACC</span>
+<span class="n">scaffold14:549974    </span> <span class="e">GGCCTCGCCCACCTCGTCCACCTCAGACTTCTCGTCCTCTCGATCGGCAGCAAGATCTTGCCCTCGACTCTCTCATCTCTCTGGAACCTCCAAACCCTCA</span>
+<span class="n">scaffold14:549874    </span> <span class="e">TCGTCCACACTTCCTCACGAACGCTCGAGGTCAAAGCCGACCTCTGGAAAATGATTCAGCTGAGGCACGTGAAGACGAACGCGTCCACGTCACTCCCGGG</span>
+<span class="n">scaffold14:549774    </span> <span class="e">CCCGCTCTCCAAGTCGAGGAAAAAAAACGATGCGACGATAATGGTCGGAGGCCTGCAGACTCTCTCCGCGATATCGCCCGACAGCTGTACGGACGACGTC</span>
+<span class="n">scaffold14:549674    </span> <span class="e">TTCGCCCGCGCGCCGGGCTTGAAGTCCCTCGGCATCCGCGGCCAGCTGTCGAAGCTGATGGAGGTAAGAGGAGTCGGTTTCGACAGCCTCGGGAAATTGG</span>
+<span class="n">scaffold14:549574    </span> <span class="e">GGCATCTCGAGAGCCTTAAGCTCTTGAACGACGTGTTCCCCCGGCCGCCGTCGGAGGCGAGGCTGACGGGGCTTCCCGGGACGTATAAATTCCCGCCAAA</span>
+<span class="n">scaffold14:549474    </span> <span class="e">ACTGAGGAAGCTGACGCTTTCGGACACACTGCTCGAGTGGAAGGAGATGGCGACTGTGGGGATGCTGGAGAATCTGGTGACGCTGAAGCTGAAGGACAAT</span>
+<span class="n">scaffold14:549374    </span> <span class="e">GCTTTCGAGGGGGAGACGTGGAGAGCAGCGGACGGGGGTTTTCGGGGGTTGAGGTTTCTGCAGATGGGGCGGTTGAATCTGGTGAGGTGGCATGCGACGG</span>
+<span class="n">scaffold14:549274    </span> <span class="e">GAAATCAGTTCCCGAGGCTGAAGAGTCTGTGCGTGAGGCACTGTGGGAGTTTGGAGGGATTGCCGTTGGGTTTGGGGGATGTTTCGAGCCTGCAGACGAT</span>
+<span class="n">scaffold14:549174    </span> <span class="e">TGATTTGTACTGCACGACTGTGTCGGCAGCGGCTTCGGGTAGGAGGATTGAGGAGGTGAAGAGAAGTGGTGGGGGAGGGAATGGGTTTAGGCTGTCNTGT</span>
+<span class="n">scaffold14:549074    </span> <span class="e">GTTCTCTAG</span><span class="f">caactgatcatatacatatataatatttttttctaagtattaaaagggatgtatttaattgaaatttcaagtgatattttgagatttttta</span>
+<span class="n">scaffold14:548974    </span> <span class="f">atatttttt</span></pre></details>
+<h3>Is there a missed last exon? Search for a splice donor/acceptor pair downstream</h3>
+<p>Candidates: exon 3 ends at the genomic position shown (a GT/GC donor follows), an AG acceptor precedes a short final exon that translates to a stop within 40 codons and contains PP/YP. Model tail is <code>GGGNGFRLSCVL</code>. Priority 0 = contains YPPD/FPPD.</p>
+<table><tr><th>priority</th><th>intron (nt)</th><th>donor</th><th>last residues of exon 3 (+ partial nt)</th><th>final exon translation (to stop)</th><th>exon 3 ends at</th><th>final exon starts at</th></tr><tr><td>2</td><td>1005</td><td>GT</td><td>GGNGFR|CT</td><td>LPPHLK*</td><td>scaffold14:549082</td><td>scaffold14:548076</td></tr><tr><td>2</td><td>1008</td><td>GC</td><td>GGGNGF|AG</td><td>SPPHLK*</td><td>scaffold14:549085</td><td>scaffold14:548076</td></tr><tr><td>2</td><td>1062</td><td>GT</td><td>NGFRLX|T</td><td>FSPRPTLIRHNYPPKLLNK*</td><td>scaffold14:549077</td><td>scaffold14:548014</td></tr><tr><td>2</td><td>1070</td><td>GT</td><td>GFRLXC|</td><td>TYLNKTQLPPKITK*</td><td>scaffold14:549075</td><td>scaffold14:548004</td></tr><tr><td>2</td><td>1077</td><td>GT</td><td>GGNGFR|CT</td><td>LPTLIRHNYPPKLLNK*</td><td>scaffold14:549082</td><td>scaffold14:548004</td></tr><tr><td>2</td><td>1080</td><td>GC</td><td>GGGNGF|AG</td><td>RPTLIRHNYPPKLLNK*</td><td>scaffold14:549085</td><td>scaffold14:548004</td></tr><tr><td>2</td><td>1085</td><td>GT</td><td>GFRLXC|</td><td>TQLPPKITK*</td><td>scaffold14:549075</td><td>scaffold14:547989</td></tr><tr><td>2</td><td>1092</td><td>GT</td><td>GGNGFR|CT</td><td>LHNYPPKLLNK*</td><td>scaffold14:549082</td><td>scaffold14:547989</td></tr><tr><td>2</td><td>1095</td><td>GC</td><td>GGGNGF|AG</td><td>RHNYPPKLLNK*</td><td>scaffold14:549085</td><td>scaffold14:547989</td></tr><tr><td>2</td><td>1269</td><td>GT</td><td>NGFRLX|T</td><td>SPLFLPFLPPGSLTI*</td><td>scaffold14:549077</td><td>scaffold14:547807</td></tr></table>
+<h2 id="b2_5_Am_NRC0">b2_5_Am_NRC0: Antirrhinum majus GWHPBJVT038999</h2>
+<table><tr><th>Genome file</th><td>Antirrhinum_majus_genome.fna</td></tr><tr><th>Locus</th><td>GWHBJVT00000007:39663908-39666586, strand +</td></tr><tr><th>Construct covered by genome</th><td>residues 1-892 of 892</td></tr><tr><th>Genome translation vs construct</th><td>100.0% identical; 0 difference(s)</td></tr><tr><th>Start codon</th><td>ATG</td></tr><tr><th>Stop codon</th><td>TAG at GWHBJVT00000007:39666584-39666586</td></tr></table>
+<div class="ok">Genome encodes the construct exactly: same protein, in frame, with a stop codon.</div>
+<h3>Exons (transcript order)</h3><table><tr><th>#</th><th>genomic start-end</th><th>length (nt)</th><th>CDS nt</th></tr><tr><td>1</td><td>39663908-39666586</td><td>2679</td><td>1-2679</td></tr></table>
+<p>Single-exon gene: no introns, so there is no splice junction to misplace.</p>
+<h3>Other NRC0 proteins aligned to the same locus</h3><table><tr><th>protein</th><th>identity</th><th>positive</th><th>aligned</th><th>3' end vs construct (nt)</th></tr><tr><td>b2_1_Ob_2_NRC0</td><td>0.77</td><td>0.89</td><td>1-892/897</td><td>-3</td></tr><tr><td>b2_2_Ml_NRC0</td><td>0.57</td><td>0.74</td><td>1-889/889</td><td>+0</td></tr><tr><td>b2_4_Sa_NRC0</td><td>0.53</td><td>0.72</td><td>1-874/881</td><td>-49</td></tr><tr><td>b1_1_Mg_NRC0</td><td>0.55</td><td>0.74</td><td>1-893/893</td><td>+0</td></tr><tr><td>b1_2_Ob__1_NRC0</td><td>0.77</td><td>0.89</td><td>1-892/897</td><td>-3</td></tr><tr><td>b1_3_Oe_NRC0</td><td>0.73</td><td>0.84</td><td>1-890/890</td><td>+0</td></tr><tr><td>b1_4_Sp_NRC0</td><td>0.57</td><td>0.74</td><td>1-889/889</td><td>+0</td></tr><tr><td>REF_Sly_NRC0</td><td>0.74</td><td>0.85</td><td>1-887/887</td><td>+0</td></tr></table>
+<h3>Construct protein</h3><pre>   1 MTDAVVEFLL ANLKELLLYH ADLISGVQDQ VESLHKELSL MKAFLKDSRE KRDEFEYVRE
+  61 LVRQITDVAY EAEDIIDTFV VNAAMRKSRS TMRRVIHVFD NASVLRNVAR EIESIRVRVK
+ 121 EIYDKKMFGI VSLPRGEPSR RISREKRPPA VEEANVVGFD EEAETIIDRL TKGLESLEVI
+ 181 TVVGMGGLGK TTLAKKIYVD PSIEYHFYLR AWIYLSQEYS RREVFLGILE SLGLITDHMF
+ 241 RMSDEWLAEE LCRHLRRNRY LIVIDDVWTR DAWDDIRMAF PDTNSGSRIL VTSRNREVAL
+ 301 HANPDSLPHN LRFLTDDESW ELLCRKTFRK ERCPFELEEL GKQIARKCYG LPLAIVVVSG
+ 361 LLLKREKTRD WWKKVAESVS TYVAKDPKQC MDVLALSYRH LPDHLKVCFI YFGVFPEDFE
+ 421 IPVWKLLRLW VAEGLVQENG QECLEDIADE YLEDLVDRNL VLVAKQRANG RIKTCRIHDM
+ 481 LRDLCVRKCA EQKFLQVIKG FTQNHPFFTP IPSYHRRLCI HSNALEFISS KPSDPHVRSF
+ 541 LCFPLEEKDI PRQHTSYILE AFGLIRVLEL RSMSFSRFPN EIVQLIHLRF VSLFGNFKIL
+ 601 PASISNLWNL QTLIVGTTSR ELKIEADIWK MLQFRHLYTN GLSFLNGPPA KTRKDNEDPF
+ 661 VRRNILTIST ISPDSCTENI LARTPSLRKL GIRGKLVMLM EKKGGSTMFD NLARLDNLET
+ 721 LKLLNDTFPL HPSHCIIPGL PPSYKFPPNL KKLTLSDTLL DWGQMSTLGM LPNLEVLKLK
+ 781 DYAFKGSHWE PLDGGFRLLR VLQLGRTDLM QWDAAGHHFP RLQHVVLRHC TSLEAIPSGL
+ 841 AEVLALQNLE LYWPKASAAT SARWIQQQKQ QMVGEMGVVN STFKLLIYPP DI</pre>
+<h3>Genomic sequence (transcript orientation; EXONS bold capitals, introns lowercase, flanks grey)</h3><details><summary>show sequence</summary><pre><span class="n">GWHBJVT00000007:39663808  </span> <span class="f">tctatgactctgaggttttagcatttcagttaatctcatggtagtagtttttaaaataacgatgacaagttaggccttctttatgcagaggtgaagtatc</span>
+<span class="n">GWHBJVT00000007:39663908  </span> <span class="e">ATGACTGACGCAGTTGTGGAATTTCTCTTGGCTAATTTGAAGGAGCTGCTGCTTTACCACGCAGATTTGATTTCTGGAGTGCAGGATCAAGTTGAATCTC</span>
+<span class="n">GWHBJVT00000007:39664008  </span> <span class="e">TTCATAAGGAACTCAGTTTGATGAAAGCATTTCTTAAGGACTCCAGAGAAAAGCGTGATGAATTTGAATATGTCAGAGAATTAGTAAGACAAATCACAGA</span>
+<span class="n">GWHBJVT00000007:39664108  </span> <span class="e">CGTTGCATATGAAGCAGAGGACATAATCGACACATTTGTGGTCAATGCAGCAATGCGAAAGTCGAGAAGCACTATGAGAAGAGTGATCCACGTGTTTGAT</span>
+<span class="n">GWHBJVT00000007:39664208  </span> <span class="e">AACGCTTCAGTGCTCCGAAATGTTGCAAGAGAAATCGAGTCCATCAGGGTAAGGGTGAAAGAAATTTATGACAAAAAGATGTTTGGAATAGTAAGCTTGC</span>
+<span class="n">GWHBJVT00000007:39664308  </span> <span class="e">CGAGAGGTGAGCCTTCACGTAGAATTTCTCGAGAGAAAAGACCACCTGCTGTGGAGGAAGCAAATGTTGTCGGATTCGATGAAGAGGCCGAAACCATAAT</span>
+<span class="n">GWHBJVT00000007:39664408  </span> <span class="e">CGATCGTCTCACTAAAGGGCTAGAGTCGCTAGAAGTTATCACGGTTGTTGGCATGGGCGGGCTTGGTAAAACAACGTTGGCCAAAAAAATATATGTTGAT</span>
+<span class="n">GWHBJVT00000007:39664508  </span> <span class="e">CCTTCTATTGAGTACCACTTTTATCTCCGTGCTTGGATATATTTATCCCAAGAATACAGTAGAAGGGAAGTTTTTCTTGGCATTTTAGAATCTTTGGGAC</span>
+<span class="n">GWHBJVT00000007:39664608  </span> <span class="e">TCATTACGGATCATATGTTTAGAATGAGCGATGAGTGGCTGGCTGAGGAACTTTGCAGACATTTAAGGAGAAATAGATACCTTATTGTCATCGATGATGT</span>
+<span class="n">GWHBJVT00000007:39664708  </span> <span class="e">CTGGACGAGAGATGCTTGGGATGATATTAGAATGGCCTTTCCAGACACTAACTCCGGGAGTAGGATATTGGTCACAAGTCGTAACAGAGAGGTGGCGTTG</span>
+<span class="n">GWHBJVT00000007:39664808  </span> <span class="e">CATGCCAACCCCGATAGTCTGCCCCACAATCTGCGTTTTCTAACTGATGATGAAAGCTGGGAGCTACTGTGTCGGAAGACTTTTCGAAAGGAGAGATGCC</span>
+<span class="n">GWHBJVT00000007:39664908  </span> <span class="e">CTTTTGAGCTAGAAGAGCTCGGGAAACAAATTGCGAGGAAATGTTACGGACTTCCACTAGCAATCGTGGTTGTTTCAGGTCTGCTTTTAAAGAGAGAAAA</span>
+<span class="n">GWHBJVT00000007:39665008  </span> <span class="e">GACACGGGACTGGTGGAAGAAAGTAGCCGAAAGTGTTAGCACATATGTTGCTAAAGATCCAAAGCAATGCATGGATGTATTAGCATTAAGCTACAGGCAT</span>
+<span class="n">GWHBJVT00000007:39665108  </span> <span class="e">TTACCAGATCACTTGAAAGTTTGCTTCATTTACTTTGGAGTCTTTCCCGAAGACTTTGAGATTCCAGTTTGGAAACTTTTAAGGTTATGGGTTGCTGAGG</span>
+<span class="n">GWHBJVT00000007:39665208  </span> <span class="e">GATTAGTGCAAGAAAACGGACAAGAATGCTTAGAGGACATAGCAGACGAGTATTTGGAGGATCTTGTTGATAGAAACCTAGTCTTAGTGGCGAAGCAGAG</span>
+<span class="n">GWHBJVT00000007:39665308  </span> <span class="e">GGCAAATGGTCGAATCAAGACATGTCGCATCCATGATATGCTGCGAGATTTATGTGTAAGAAAATGTGCCGAGCAAAAGTTTTTGCAGGTGATCAAAGGA</span>
+<span class="n">GWHBJVT00000007:39665408  </span> <span class="e">TTCACGCAAAACCATCCGTTTTTCACCCCCATCCCAAGCTATCATCGACGACTTTGCATCCATTCAAATGCATTGGAATTTATTTCGTCAAAGCCTTCTG</span>
+<span class="n">GWHBJVT00000007:39665508  </span> <span class="e">ATCCGCATGTCCGCTCTTTCTTATGTTTTCCCTTAGAAGAAAAGGATATTCCCCGACAACATACATCGTACATACTTGAAGCTTTTGGGTTAATCAGAGT</span>
+<span class="n">GWHBJVT00000007:39665608  </span> <span class="e">GTTGGAGTTGAGGTCGATGAGTTTCTCACGGTTTCCTAATGAGATAGTGCAGTTGATACACTTGCGATTCGTATCCCTCTTCGGTAACTTTAAGATTCTT</span>
+<span class="n">GWHBJVT00000007:39665708  </span> <span class="e">CCAGCATCAATCTCCAATCTTTGGAATCTCCAAACACTCATTGTAGGAACAACATCCCGCGAACTCAAAATCGAAGCAGACATATGGAAAATGTTACAGT</span>
+<span class="n">GWHBJVT00000007:39665808  </span> <span class="e">TCAGGCATCTCTATACAAATGGTTTAAGTTTCTTAAATGGGCCACCTGCAAAGACAAGAAAGGATAATGAAGATCCTTTTGTTAGAAGAAACATATTAAC</span>
+<span class="n">GWHBJVT00000007:39665908  </span> <span class="e">GATCTCCACAATATCACCTGATAGTTGCACAGAGAATATACTGGCAAGAACTCCGAGTTTGCGTAAGTTAGGAATTCGCGGGAAGTTAGTCATGCTAATG</span>
+<span class="n">GWHBJVT00000007:39666008  </span> <span class="e">GAGAAAAAAGGAGGATCAACCATGTTCGATAATCTTGCACGACTAGACAACCTCGAGACTTTAAAACTGTTGAATGATACGTTCCCTCTGCATCCATCCC</span>
+<span class="n">GWHBJVT00000007:39666108  </span> <span class="e">ATTGCATAATTCCAGGCCTTCCACCATCGTATAAGTTTCCACCAAATTTAAAGAAGTTAACTTTGTCAGACACATTGCTAGACTGGGGTCAAATGTCTAC</span>
+<span class="n">GWHBJVT00000007:39666208  </span> <span class="e">ACTTGGTATGCTGCCAAACCTCGAGGTTTTGAAGCTTAAAGACTATGCCTTTAAAGGAAGTCACTGGGAGCCACTCGATGGGGGTTTCCGTCTGCTAAGA</span>
+<span class="n">GWHBJVT00000007:39666308  </span> <span class="e">GTACTGCAGCTTGGGAGAACTGATCTTATGCAGTGGGATGCTGCAGGCCATCATTTCCCCCGACTTCAACATGTGGTACTTAGACACTGCACGAGCCTTG</span>
+<span class="n">GWHBJVT00000007:39666408  </span> <span class="e">AGGCGATTCCTTCTGGTTTAGCTGAAGTATTGGCTCTTCAAAATCTGGAACTGTATTGGCCCAAGGCCTCGGCTGCAACTTCGGCTAGGTGGATTCAACA</span>
+<span class="n">GWHBJVT00000007:39666508  </span> <span class="e">GCAAAAACAACAGATGGTGGGGGAGATGGGAGTGGTAAACTCTACATTTAAGCTCCTTATTTATCCTCCTGACATTTAG</span><span class="f">tcaaacatgtatcatatgtat</span>
+<span class="n">GWHBJVT00000007:39666608  </span> <span class="f">gtgttgtgtgtgtccctttggagaactacttgtataaataagagatgtttcctcgttcattcagcaaaagaatgtctaa</span></pre></details>
+<h2 id="b1_1_Mg_NRC0">b1_1_Mg_NRC0: Mimulus guttatus XP_012846196.1</h2>
+<table><tr><th>Genome file</th><td>Erythranthe_guttata_genome.fna</td></tr><tr><th>Locus</th><td>NW_012193768.1:90923-94314, strand -</td></tr><tr><th>Construct covered by genome</th><td>residues 1-893 of 893</td></tr><tr><th>Genome translation vs construct</th><td>100.0% identical; 0 difference(s)</td></tr><tr><th>Start codon</th><td>ATG</td></tr><tr><th>Stop codon</th><td>TGA at NW_012193768.1:90923-90925</td></tr></table>
+<div class="ok">Genome encodes the construct exactly: same protein, in frame, with a stop codon.</div>
+<h3>Exons (transcript order)</h3><table><tr><th>#</th><th>genomic start-end</th><th>length (nt)</th><th>CDS nt</th></tr><tr><td>1</td><td>93874-94314</td><td>441</td><td>1-441</td></tr><tr><td>2</td><td>90923-93163</td><td>2241</td><td>442-2682</td></tr></table>
+<h3>Introns</h3><table><tr><th>after exon</th><th>genomic</th><th>size (nt)</th><th>donor</th><th>acceptor</th><th>canonical</th><th>protein position</th></tr><tr><td>1</td><td>93164-93873</td><td>710</td><td>GT</td><td>AG</td><td>yes</td><td>after residue 147, phase 0</td></tr></table>
+<h3>Other NRC0 proteins aligned to the same locus</h3><table><tr><th>protein</th><th>identity</th><th>positive</th><th>aligned</th><th>3' end vs construct (nt)</th></tr><tr><td>b2_1_Ob_2_NRC0</td><td>0.54</td><td>0.73</td><td>1-891/897</td><td>-6</td></tr><tr><td>b2_2_Ml_NRC0</td><td>0.90</td><td>0.95</td><td>1-889/889</td><td>+0</td></tr><tr><td>b2_3_Si_NRC0</td><td>0.82</td><td>0.92</td><td>1-892/892</td><td>+0</td></tr><tr><td>b2_4_Sa_NRC0</td><td>0.70</td><td>0.83</td><td>1-878/881</td><td>-21</td></tr><tr><td>b2_5_Am_NRC0</td><td>0.55</td><td>0.74</td><td>1-892/892</td><td>+0</td></tr><tr><td>b1_2_Ob__1_NRC0</td><td>0.54</td><td>0.72</td><td>1-891/897</td><td>-6</td></tr><tr><td>b1_3_Oe_NRC0</td><td>0.54</td><td>0.72</td><td>1-890/890</td><td>+0</td></tr><tr><td>b1_4_Sp_NRC0</td><td>0.78</td><td>0.88</td><td>1-889/889</td><td>+0</td></tr><tr><td>REF_Sly_NRC0</td><td>0.55</td><td>0.72</td><td>1-887/887</td><td>+0</td></tr></table>
+<h3>Construct protein</h3><pre>   1 MADAAVEFLL ENLKQLLLYN AKLITDIKDQ VEFLYNDLTL FKAFLKDSTE KRSKHETLKE
+  61 LVKQIRNVVY EAEDAIDSFV AQAAAHKARK PLSKALHMFD YPAKLRNVGR EIESIRTKVK
+ 121 DIYEHKKFGF EIVNVGDGSN GGTKEKKPPV VEEDNVVGFE DEAEKVINLL TGGSDELQVI
+ 181 SIVGMPGLGK TTLAKMIYRN SKIEYEFYSR AWVYVSQDYS RKELFLNILS NFTQLTDSMY
+ 241 KMNDENLSKE LYKFLEKGKY LIVLDDVWTE EAWNDLKIAF PKNNKRSRIL ITSRIKRVAI
+ 301 HANPNLEPHN LRFLTPEESW KLLQRKALGA ENCPEEFMRD GMHISNECQG LPLAIVVIGG
+ 361 ILLEKGTDWW ERVARSVDAY IAMDQDKRVD NFIALSYNHL PYHLKACFIY FGMFPEDFEI
+ 421 PVWKLVRLWI AEGFIQQNQE MSWEDIAEEY LEDLVSRNLV MVGRLRSNGK IKTCRIHDML
+ 481 HEFCKKEAAE ENFFQEIKRF DRGSYVSSNP ALEKYRRLCI HTRVLNYISS KPEGPRVRSF
+ 541 LSFSSDETIL PTEHNSTIPG AFKLLRVLDA RSVIFTRFPT DLTKLVHLRY IVLSSNFKML
+ 601 PEAISSLWNM QTLVVETSSR VLDIKADIWK MIQLRHVKTN ASTVLPGPLS RSRKSKDEVL
+ 661 MSGTLQTLST VSPESCTEEV FARAPNLKVL GIRGQLGKLL EIKNGSMLFD SLGRLSHLEN
+ 721 LKLINDVFPR PPSEGSLSRL PHPYKFPPNL RKLTLSDTLL EWKDMSTLGM LENLEVLKLK
+ 781 DNAFKGEWWK TEDGGFRGLR VLHIGRTNLV TWNVASGNHF PRLRHLFLKH CGYLASLPLV
+ 841 FGDVVCLQVV DIYCTNESVA ASARKIEGRK MELQGKQSGR GNGFKLSVYP PDQ</pre>
+<h3>Genomic sequence (transcript orientation; EXONS bold capitals, introns lowercase, flanks grey)</h3><details><summary>show sequence</summary><pre><span class="n">NW_012193768.1:94414     </span> <span class="f">ccagttagttgcaccttgggtcaacttccaaaacttcaacactactgtgaacctccggcgactgtctaccaactgttcgacgaaaagccgcagagagaaa</span>
+<span class="n">NW_012193768.1:94314     </span> <span class="e">ATGGCGGACGCCGCCGTGGAATTCCTGCTGGAGAATCTCAAGCAACTACTTCTCTACAACGCCAAACTGATTACCGACATCAAAGACCAGGTCGAATTCC</span>
+<span class="n">NW_012193768.1:94214     </span> <span class="e">TCTACAACGACCTCACCTTGTTCAAAGCTTTCCTCAAAGATTCGACCGAAAAGCGCAGCAAGCACGAGACTTTGAAGGAGCTGGTCAAGCAGATCAGAAA</span>
+<span class="n">NW_012193768.1:94114     </span> <span class="e">CGTGGTGTACGAGGCCGAAGACGCCATCGATTCGTTCGTCGCCCAAGCCGCTGCCCACAAGGCCCGGAAGCCCCTTTCCAAAGCTCTGCACATGTTCGAT</span>
+<span class="n">NW_012193768.1:94014     </span> <span class="e">TATCCGGCCAAGCTTCGCAATGTCGGGAGGGAAATCGAGTCGATCCGGACCAAGGTTAAGGATATTTACGAGCATAAGAAGTTTGGATTCGAAATCGTCA</span>
+<span class="n">NW_012193768.1:93914     </span> <span class="e">ACGTCGGCGATGGATCTAACGGTGGGACGAAGGAGAAAAAG</span><span class="i">gtaaattcacaaaagggctctcctctcttctttgataatcatcgtcgggttgaagtttc</span>
+<span class="n">NW_012193768.1:93814     </span> <span class="i">tgctggtcaataaagtcaacgtcaaaagaaaaattcaaaattgtgatgtaataaattggtctcatattcttaccttatttcacaactcagaataaacttt</span>
+<span class="n">NW_012193768.1:93714     </span> <span class="i">ttgaaattttaactttgatgttggaaatctaaatattagaaaacatttttatgtgtttttcattgatagcaagtttttgaaattttccgattttggaaca</span>
+<span class="n">NW_012193768.1:93614     </span> <span class="i">atattttcatttcgaattccaaagtttccgattccgatttttttatttgtttttggaacggaattaaaatacatattggattcagattttccgatttgat</span>
+<span class="n">NW_012193768.1:93514     </span> <span class="i">tttaatatccgaacatgtttccgagaattaagattattttccgaaaactgcaaataattatgtacttttgtagtatatgtgactaaaaaaattgaaattt</span>
+<span class="n">NW_012193768.1:93414     </span> <span class="i">ccgaattacgccgattccaatcggaactccgtttttttcgggaacggaattagaattagttttccacttccgaaaaaatggattttttctgaagaccaat</span>
+<span class="n">NW_012193768.1:93314     </span> <span class="i">tcccatccggttggtccgatttccactcctaatccgaatcaactttatgtatgatttacgcgatagaatagataaatttcgctttttagtaacttaacca</span>
+<span class="n">NW_012193768.1:93214     </span> <span class="i">gttttcctggactaagtcattcttgattattgattcttgattattacacag</span><span class="e">CCTCCAGTTGTTGAAGAAGACAACGTTGTCGGTTTCGAAGACGAGGCAG</span>
+<span class="n">NW_012193768.1:93114     </span> <span class="e">AAAAGGTGATCAATCTTCTAACCGGAGGGTCCGACGAACTACAAGTCATTTCAATAGTCGGCATGCCTGGCCTCGGCAAAACCACCCTAGCCAAAATGAT</span>
+<span class="n">NW_012193768.1:93014     </span> <span class="e">TTACCGCAATTCCAAAATCGAATACGAATTCTACAGCCGCGCATGGGTGTACGTCTCACAAGACTACAGCAGAAAAGAACTCTTCCTCAACATCCTCAGC</span>
+<span class="n">NW_012193768.1:92914     </span> <span class="e">AATTTCACACAGCTCACAGATTCCATGTACAAAATGAACGACGAAAATTTATCCAAAGAGCTCTACAAATTCTTGGAAAAGGGAAAATACTTAATAGTTT</span>
+<span class="n">NW_012193768.1:92814     </span> <span class="e">TGGACGATGTGTGGACCGAAGAAGCATGGAATGACCTCAAAATCGCTTTCCCGAAAAACAATAAACGGAGTAGAATACTTATAACCAGTCGTATCAAGAG</span>
+<span class="n">NW_012193768.1:92714     </span> <span class="e">AGTTGCTATACATGCAAACCCTAATTTAGAGCCTCATAATTTACGGTTTTTAACCCCCGAAGAGAGCTGGAAGTTGCTACAGAGAAAGGCTTTGGGTGCA</span>
+<span class="n">NW_012193768.1:92614     </span> <span class="e">GAGAATTGCCCTGAGGAGTTTATGAGAGATGGCATGCATATATCAAACGAATGTCAAGGGCTACCACTTGCTATAGTTGTGATCGGCGGGATTCTTCTTG</span>
+<span class="n">NW_012193768.1:92514     </span> <span class="e">AAAAAGGAACCGATTGGTGGGAAAGAGTTGCGAGAAGCGTCGATGCTTATATTGCGATGGACCAGGATAAACGTGTGGACAATTTCATAGCTTTGAGCTA</span>
+<span class="n">NW_012193768.1:92414     </span> <span class="e">CAATCATTTGCCGTACCATTTAAAGGCGTGCTTTATTTATTTCGGGATGTTTCCGGAAGATTTTGAAATACCCGTTTGGAAGCTCGTTCGTCTTTGGATT</span>
+<span class="n">NW_012193768.1:92314     </span> <span class="e">GCAGAGGGTTTCATACAACAGAATCAAGAAATGAGCTGGGAGGATATTGCAGAGGAGTATTTGGAAGATCTTGTGAGCAGAAATTTAGTGATGGTCGGAC</span>
+<span class="n">NW_012193768.1:92214     </span> <span class="e">GGTTGAGATCGAACGGCAAGATTAAAACATGTCGTATACATGATATGTTGCACGAGTTCTGCAAGAAGGAAGCTGCGGAGGAGAATTTCTTCCAAGAGAT</span>
+<span class="n">NW_012193768.1:92114     </span> <span class="e">AAAACGGTTCGATCGAGGCAGCTATGTTTCTTCAAACCCTGCTTTGGAGAAGTACCGTAGACTATGCATACACACACGTGTGTTGAACTATATCTCTTCG</span>
+<span class="n">NW_012193768.1:92014     </span> <span class="e">AAGCCTGAGGGCCCACGTGTTCGTTCGTTCTTGTCCTTCTCGAGCGACGAGACTATTTTGCCAACGGAGCATAATTCTACGATTCCCGGTGCGTTTAAAT</span>
+<span class="n">NW_012193768.1:91914     </span> <span class="e">TGCTTAGGGTATTGGATGCCCGCTCTGTGATTTTTACCCGTTTTCCAACTGATCTTACCAAATTGGTTCACTTGAGGTACATTGTGCTCTCGAGCAATTT</span>
+<span class="n">NW_012193768.1:91814     </span> <span class="e">CAAGATGCTGCCTGAGGCAATTTCGAGCTTATGGAACATGCAAACCCTAGTTGTGGAGACTTCTTCGAGGGTTCTTGACATTAAAGCGGATATATGGAAG</span>
+<span class="n">NW_012193768.1:91714     </span> <span class="e">ATGATCCAACTGAGGCATGTGAAAACGAACGCTTCGACTGTTTTGCCGGGCCCACTTTCGAGGTCGAGGAAGAGTAAAGATGAAGTCTTGATGAGTGGGA</span>
+<span class="n">NW_012193768.1:91614     </span> <span class="e">CCCTCCAAACACTTTCCACAGTCTCGCCCGAGAGCTGCACGGAGGAGGTTTTCGCTCGTGCACCGAATCTGAAAGTGCTGGGCATTCGGGGGCAATTAGG</span>
+<span class="n">NW_012193768.1:91514     </span> <span class="e">TAAACTTCTCGAAATTAAAAACGGGAGTATGTTGTTCGATAGTTTGGGGAGATTGAGTCATTTGGAGAATTTGAAGTTAATAAACGATGTTTTTCCTCGT</span>
+<span class="n">NW_012193768.1:91414     </span> <span class="e">CCGCCTTCTGAAGGGAGTTTGAGCAGACTTCCTCATCCGTATAAGTTTCCTCCGAACCTGAGGAAGTTGACATTGTCGGACACTTTGCTCGAGTGGAAAG</span>
+<span class="n">NW_012193768.1:91314     </span> <span class="e">ACATGTCTACCCTTGGAATGTTGGAGAATCTTGAAGTGCTTAAGTTGAAGGACAATGCCTTTAAGGGCGAGTGGTGGAAAACGGAGGACGGGGGTTTTAG</span>
+<span class="n">NW_012193768.1:91214     </span> <span class="e">GGGCTTGAGGGTCTTGCATATTGGGAGGACTAATTTGGTTACGTGGAATGTTGCTTCGGGGAATCATTTTCCGAGGTTGAGGCATCTTTTTCTCAAACAC</span>
+<span class="n">NW_012193768.1:91114     </span> <span class="e">TGCGGTTACCTTGCTTCGCTGCCGCTGGTGTTTGGGGATGTGGTGTGCCTGCAAGTAGTGGATATTTACTGTACGAATGAATCGGTGGCGGCTTCTGCTA</span>
+<span class="n">NW_012193768.1:91014     </span> <span class="e">GGAAGATTGAGGGGAGGAAAATGGAGTTGCAGGGGAAGCAGAGTGGCAGAGGGAATGGATTTAAGCTGTCTGTTTATCCACCGGATCAGTGA</span><span class="f">tttttttc</span>
+<span class="n">NW_012193768.1:90914     </span> <span class="f">gttcaatttgtgagattttttattttatttttattcttttaattcaaaaaaaaaaaaaattgatctttttcgtgtgtaataatatttagact</span></pre></details>
+<h2 id="b1_2_Ob__1_NRC0">b1_2_Ob__1_NRC0: Ocimum basilicum ObP08Ag014010.1 (subgenome A)</h2>
+<table><tr><th>Genome file</th><td>Ocimum_basilicum_genome.fna</td></tr><tr><th>Locus</th><td>ObP1.0ch08A:28587919-28590612, strand +</td></tr><tr><th>Construct covered by genome</th><td>residues 1-897 of 897</td></tr><tr><th>Genome translation vs construct</th><td>100.0% identical; 0 difference(s)</td></tr><tr><th>Start codon</th><td>ATG</td></tr><tr><th>Stop codon</th><td>TAG at ObP1.0ch08A:28590610-28590612</td></tr></table>
+<div class="flag">C-terminus differs from most other NRC0 proteins: orthologs align up to the 3&#x27; end -18,-87 nt earlier than this construct (see C-terminal table).</div>
+<div class="ok"><b>Note:</b> Single-exon gene, so no intron can be misplaced. The C-terminus is 6 aa longer than in the other NRC0 proteins (same in the A and B homoeologs).</div>
+<h3>Exons (transcript order)</h3><table><tr><th>#</th><th>genomic start-end</th><th>length (nt)</th><th>CDS nt</th></tr><tr><td>1</td><td>28587919-28590612</td><td>2694</td><td>1-2694</td></tr></table>
+<p>Single-exon gene: no introns, so there is no splice junction to misplace.</p>
+<h3>Other NRC0 proteins aligned to the same locus</h3><table><tr><th>protein</th><th>identity</th><th>positive</th><th>aligned</th><th>3' end vs construct (nt)</th></tr><tr><td>b2_2_Ml_NRC0</td><td>0.56</td><td>0.73</td><td>1-889/889</td><td>-18</td></tr><tr><td>b2_3_Si_NRC0</td><td>0.56</td><td>0.74</td><td>1-892/892</td><td>-18</td></tr><tr><td>b2_4_Sa_NRC0</td><td>0.53</td><td>0.70</td><td>1-866/881</td><td>-87</td></tr><tr><td>b2_5_Am_NRC0</td><td>0.77</td><td>0.89</td><td>1-892/892</td><td>-18</td></tr><tr><td>b1_1_Mg_NRC0</td><td>0.54</td><td>0.72</td><td>1-893/893</td><td>-18</td></tr><tr><td>b1_3_Oe_NRC0</td><td>0.68</td><td>0.81</td><td>1-890/890</td><td>-18</td></tr><tr><td>b1_4_Sp_NRC0</td><td>0.54</td><td>0.72</td><td>1-889/889</td><td>-18</td></tr><tr><td>REF_Sly_NRC0</td><td>0.69</td><td>0.83</td><td>1-887/887</td><td>-18</td></tr></table>
+<h3>Construct protein</h3><pre>   1 MADAVVGFLL ANLKELLLYH TDLISGVKDQ VESLHKELSL MQAFLKDSRE MRYESEYVRE
+  61 VVRQITDVAY EAEDIIDSFV VNAAMHKSRN TMKKMLHLFD NASLLRSVAR EIESIRAKVK
+ 121 EIYDNKMFGI VSMSEREPSR RGKRRRRPPV VEEANVVGFD QEAETIISRL TQGPDFLEVV
+ 181 SIIGMGGLGK TTLARKVYVD PAIEYHFYLR AWIYVSQEYN RRDVFLGVLE SLRVVNDQMF
+ 241 KMSDDGLAEE LCRQLKNNRY LIVIDDVWTR EAWDDIRVAF PDTNTGSRIL LTSRNREVAL
+ 301 QANPGSPPHN LRFLTDDESW ELLRHKAFRK ESCPPELEGL GKQIARKCYG LPLAIVVIAG
+ 361 LLLKREKTRD WWRRVGESVS TFVAKDPEQC MEVLALSYRH LPDHLKVCFI YFGIFPEDSE
+ 421 IPVWKLLRLW VAEGFVQENG QECLEDLAEE YLEDLVDRNL VLVAKKSSNG RIKTCRIHDM
+ 481 LRDLCVKEGA EQKFLQVIKG SGQMPFSTSS SQTYHRRLCI HSNVLDFISS KPSGTHVRSL
+ 541 LCLVSEEKSV PRQHTSFINE AFGLVRVLDV MSISFPRFPT EIVHLVHLRF VALYGDFKIL
+ 601 PASISNLWNL QTVIIRTMRR ELNIQADIWK MLQLRHLHTN GICFLQGPPA QTRRNYEDPF
+ 661 VRRNILTIST ISPDSCTENI LARTPNLRKL AIRGKMITLV EEKAGSSMFD ILAKLDHLES
+ 721 LKLWNDAFPL DPSKCIVPYL PQSYKFPPNL KKLTLSDTFL EWEHMSTLGT LPNLEVLKLK
+ 781 DYAFKGSEWE PLDGGFRVLR VLHIGRTDLV RWEASGHHFP RLEDVVFRLC SALDVIPVGL
+ 841 AEVSALRNME LHWPKATAAN SARFIQRQKI KMQQELGLVN ASFKLTIFPP DVGLASN</pre>
+<h3>Genomic sequence (transcript orientation; EXONS bold capitals, introns lowercase, flanks grey)</h3><details><summary>show sequence</summary><pre><span class="n">ObP1.0ch08A:28587819  </span> <span class="f">attacagtgagaattagtaatatggttcattgtcattgtctgctttacactcatccatttcacttgcacttgttaattgtatttttgtaattgcagtgat</span>
+<span class="n">ObP1.0ch08A:28587919  </span> <span class="e">ATGGCTGATGCAGTTGTGGGATTTCTTTTGGCAAATCTCAAGGAGCTGCTGCTTTACCACACAGATCTCATCTCTGGAGTGAAGGACCAAGTTGAGTCTC</span>
+<span class="n">ObP1.0ch08A:28588019  </span> <span class="e">TCCACAAGGAACTCAGCTTAATGCAAGCATTCCTCAAAGACTCGAGAGAAATGCGTTATGAATCCGAATATGTTAGGGAAGTGGTCAGACAGATCACAGA</span>
+<span class="n">ObP1.0ch08A:28588119  </span> <span class="e">TGTCGCCTACGAGGCTGAGGACATCATCGATTCCTTCGTAGTCAACGCTGCCATGCACAAGTCCAGAAACACCATGAAGAAAATGTTGCACCTCTTTGAC</span>
+<span class="n">ObP1.0ch08A:28588219  </span> <span class="e">AATGCATCACTTCTCCGCAGCGTTGCAAGAGAAATCGAGTCCATAAGGGCAAAAGTCAAGGAGATTTACGACAACAAGATGTTCGGGATAGTGAGCATGT</span>
+<span class="n">ObP1.0ch08A:28588319  </span> <span class="e">CCGAAAGGGAGCCCTCTCGTAGAGGAAAACGAAGGAGGAGACCCCCTGTAGTGGAGGAAGCAAATGTTGTGGGCTTCGACCAAGAGGCCGAAACCATAAT</span>
+<span class="n">ObP1.0ch08A:28588419  </span> <span class="e">CTCACGTCTCACTCAAGGCCCCGATTTTCTTGAGGTTGTGTCAATCATTGGCATGGGAGGGCTCGGGAAAACAACACTGGCTAGGAAGGTTTACGTCGAT</span>
+<span class="n">ObP1.0ch08A:28588519  </span> <span class="e">CCTGCAATAGAGTATCACTTCTATCTTCGCGCGTGGATATATGTGTCTCAAGAATACAATAGAAGGGATGTGTTTCTTGGAGTTTTAGAATCTTTACGTG</span>
+<span class="n">ObP1.0ch08A:28588619  </span> <span class="e">TAGTGAATGACCAAATGTTTAAAATGAGTGATGATGGGTTGGCTGAGGAGCTGTGCAGGCAGTTAAAAAACAACAGATACCTTATTGTGATAGACGACGT</span>
+<span class="n">ObP1.0ch08A:28588719  </span> <span class="e">ATGGACTAGAGAAGCGTGGGATGACATTAGAGTGGCGTTTCCAGACACCAACACGGGGAGTAGAATATTGCTAACAAGCCGAAACAGAGAGGTGGCGTTG</span>
+<span class="n">ObP1.0ch08A:28588819  </span> <span class="e">CAGGCTAATCCGGGCAGCCCTCCTCACAATCTGCGTTTCCTAACTGATGATGAAAGTTGGGAACTGCTTCGACACAAGGCCTTCCGAAAGGAGAGCTGCC</span>
+<span class="n">ObP1.0ch08A:28588919  </span> <span class="e">CTCCTGAGCTGGAGGGGCTTGGAAAGCAGATTGCAAGAAAATGTTATGGTCTTCCACTTGCAATTGTGGTTATAGCAGGGCTGCTTTTGAAGAGGGAAAA</span>
+<span class="n">ObP1.0ch08A:28589019  </span> <span class="e">GACTCGCGATTGGTGGAGGAGAGTCGGTGAGAGTGTCAGCACGTTTGTTGCTAAAGATCCGGAGCAATGCATGGAAGTATTGGCACTGAGCTACAGACAT</span>
+<span class="n">ObP1.0ch08A:28589119  </span> <span class="e">TTACCGGATCATTTGAAGGTTTGTTTCATCTATTTTGGGATATTTCCTGAGGACTCCGAGATCCCAGTTTGGAAGTTGCTGAGGTTATGGGTGGCTGAAG</span>
+<span class="n">ObP1.0ch08A:28589219  </span> <span class="e">GATTCGTTCAAGAAAACGGGCAAGAATGCTTGGAGGACTTAGCCGAAGAGTATCTAGAGGATCTTGTCGACAGAAACTTAGTCTTGGTGGCAAAGAAGAG</span>
+<span class="n">ObP1.0ch08A:28589319  </span> <span class="e">CAGTAACGGAAGGATCAAAACATGCCGGATTCATGATATGCTGCGCGATCTCTGTGTCAAAGAAGGCGCCGAGCAGAAGTTCTTGCAGGTGATCAAGGGC</span>
+<span class="n">ObP1.0ch08A:28589419  </span> <span class="e">TCTGGACAGATGCCCTTCTCAACATCATCATCTCAAACTTATCACCGTCGTCTTTGCATCCATTCCAATGTGTTGGATTTCATTTCATCGAAACCCTCTG</span>
+<span class="n">ObP1.0ch08A:28589519  </span> <span class="e">GGACCCACGTCCGCTCCTTGCTGTGTTTGGTCTCGGAAGAGAAGAGTGTGCCTAGACAACACACATCTTTCATAAATGAAGCATTTGGATTGGTGAGGGT</span>
+<span class="n">ObP1.0ch08A:28589619  </span> <span class="e">GTTAGATGTAATGTCCATTAGTTTCCCACGCTTCCCAACGGAGATCGTGCATCTCGTCCACCTCAGATTCGTGGCACTCTATGGCGATTTCAAGATTCTC</span>
+<span class="n">ObP1.0ch08A:28589719  </span> <span class="e">CCTGCTTCCATCTCCAACCTCTGGAATCTACAGACCGTCATTATAAGGACAATGCGCCGCGAGCTCAACATCCAAGCAGACATTTGGAAAATGTTGCAGT</span>
+<span class="n">ObP1.0ch08A:28589819  </span> <span class="e">TGAGGCACCTCCACACGAATGGGATATGTTTCCTGCAGGGGCCTCCTGCTCAAACACGAAGGAACTACGAGGACCCCTTTGTCCGAAGAAACATACTCAC</span>
+<span class="n">ObP1.0ch08A:28589919  </span> <span class="e">TATATCCACTATCTCCCCCGACAGCTGCACCGAGAACATTCTTGCAAGAACTCCCAATCTAAGAAAGCTGGCAATTCGTGGGAAGATGATCACACTTGTG</span>
+<span class="n">ObP1.0ch08A:28590019  </span> <span class="e">GAAGAAAAGGCAGGCAGCAGCATGTTTGACATTCTTGCCAAGCTAGACCATCTGGAGAGCTTGAAACTGTGGAATGATGCGTTCCCACTAGATCCTTCAA</span>
+<span class="n">ObP1.0ch08A:28590119  </span> <span class="e">AATGCATCGTGCCCTACCTCCCGCAGTCGTATAAGTTCCCACCAAACTTGAAGAAGTTAACTCTTTCGGACACGTTTCTTGAGTGGGAACACATGTCTAC</span>
+<span class="n">ObP1.0ch08A:28590219  </span> <span class="e">ATTAGGCACGCTGCCAAATCTGGAGGTGCTGAAGCTGAAAGACTATGCATTTAAGGGGAGTGAGTGGGAGCCACTCGACGGGGGGTTTCGTGTGCTGAGA</span>
+<span class="n">ObP1.0ch08A:28590319  </span> <span class="e">GTTTTGCACATAGGGAGGACTGATCTGGTTCGGTGGGAAGCTTCGGGGCATCACTTTCCTAGACTTGAAGATGTGGTATTCAGACTGTGTTCGGCCCTGG</span>
+<span class="n">ObP1.0ch08A:28590419  </span> <span class="e">ATGTGATCCCAGTGGGTTTAGCAGAGGTATCTGCATTAAGGAATATGGAGCTGCACTGGCCTAAAGCCACTGCTGCCAACTCTGCTAGATTCATTCAGAG</span>
+<span class="n">ObP1.0ch08A:28590519  </span> <span class="e">GCAGAAAATTAAGATGCAACAAGAGCTAGGGTTGGTGAATGCTTCATTTAAGCTCACTATTTTTCCTCCAGATGTTGGTCTTGCATCAAACTAG</span><span class="f">aaatgc</span>
+<span class="n">ObP1.0ch08A:28590619  </span> <span class="f">agattcagaataatacaattaaatgagtctgcatggtaatttctcaatgtcaagactcaatttcgggttcagacacaatcaaagctagtaaaat</span></pre></details>
+<h2 id="b1_3_Oe_NRC0">b1_3_Oe_NRC0: Olea europaea XP_022877138.1</h2>
+<table><tr><th>Genome file</th><td>Olea_europaea_genome.fna</td></tr><tr><th>Locus</th><td>NC_036242.1:527255-529927, strand -</td></tr><tr><th>Construct covered by genome</th><td>residues 1-890 of 890</td></tr><tr><th>Genome translation vs construct</th><td>100.0% identical; 0 difference(s)</td></tr><tr><th>Start codon</th><td>ATG</td></tr><tr><th>Stop codon</th><td>TAG at NC_036242.1:527255-527257</td></tr></table>
+<div class="ok">Genome encodes the construct exactly: same protein, in frame, with a stop codon.</div>
+<h3>Exons (transcript order)</h3><table><tr><th>#</th><th>genomic start-end</th><th>length (nt)</th><th>CDS nt</th></tr><tr><td>1</td><td>527255-529927</td><td>2673</td><td>1-2673</td></tr></table>
+<p>Single-exon gene: no introns, so there is no splice junction to misplace.</p>
+<h3>Other NRC0 proteins aligned to the same locus</h3><table><tr><th>protein</th><th>identity</th><th>positive</th><th>aligned</th><th>3' end vs construct (nt)</th></tr><tr><td>b2_1_Ob_2_NRC0</td><td>0.68</td><td>0.81</td><td>1-891/897</td><td>-6</td></tr><tr><td>b2_5_Am_NRC0</td><td>0.73</td><td>0.84</td><td>1-892/892</td><td>+0</td></tr><tr><td>b1_2_Ob__1_NRC0</td><td>0.68</td><td>0.82</td><td>1-891/897</td><td>-6</td></tr><tr><td>REF_Sly_NRC0</td><td>0.70</td><td>0.82</td><td>1-887/887</td><td>+0</td></tr></table>
+<h3>Construct protein</h3><pre>   1 MADAIVEFLL VNLKELLLYH VDLISGVKDQ VESLHKELSL MKAFLKDSRE KRNESEYVRE
+  61 SVRQITAVAY KAEDIIDTFV VNEASKKRRG VKKMIPGFGN KNLLNLAKDI ESIKTTVKEI
+ 121 YDKKMCGIES LQNGEPSRRS ARQKREPFVE DENVVGFDEE ARTIIDRLTE GSEQLEIVSV
+ 181 VGMGGLGKTT LARKVYSDPR IEYHFYLRAW TYVSQEYSRR EVFLGILESL NLNFDQMYKM
+ 241 SDEKLAEELC KHLRNNKYLI VIDDVWTKEA WDDLRRAFPK TKLGSRILLT SRNTEVAKLA
+ 301 DPYSHPHHLR FLTEEESWEL LCRKVFGRGS CPSELENLGK IIATKCCGLP LAIVVISGLL
+ 361 IKKDKNRDWW RKVAESVSSY VAKDPKQCMD VLALSYRHLP EHLKICFLYF GVFPEDYEIP
+ 421 VWKLLRLWAA EGFIQETEHE DLEDTAEDYL EDLVDRNLVL VGKRRANGRI KTCRIHDMLR
+ 481 DLCLREGKDD KFLQVIKSSE QNPFLSTPFE NDCRRLCIHS KILEFISSKP SYPYVRSFLC
+ 541 FATEEMDLPR RDTSSIYEAF ELLRVLDLRP ICFPLFPKEL DHLVHLRFIV LFGQFKKIPS
+ 601 QISSLWNLQT LIVRTTSRDL DIEANIWKMK QFRHLYVTGL SRLSGPLAQT RRDNEDPFVR
+ 661 SNIKTISTIL PDSCTENVLA RTPGLKKLGI RGRLAKLMEI RGGSSLFDNL SKLGKLETLK
+ 721 LLNDTYPEPP AHCVVPGLPQ HYKFPPNLKK LTLSDTLLDW GHMSTLGVLP NLEVLKLKDN
+ 781 AFEGSHWKPL DGGFRLLKVL QIGKTNLVRW DALGHHFPKL QSVVLKHCTS LVAIPSGLGE
+ 841 VSVLQNMELY WPTKTAVVSA RVIHQQKLQL QSKQQQVNNL FKLVIYPPDC </pre>
+<h3>Genomic sequence (transcript orientation; EXONS bold capitals, introns lowercase, flanks grey)</h3><details><summary>show sequence</summary><pre><span class="n">NC_036242.1:530027    </span> <span class="f">attcaggtattggactgtagctcgtggctcaattttttgactgatagctgagaaataagcatattacgggtttttttctagaagagatacagggtgtgaa</span>
+<span class="n">NC_036242.1:529927    </span> <span class="e">ATGGCTGATGCAATTGTAGAATTTCTCTTGGTGAACTTGAAGGAGCTTCTACTTTACCATGTAGATCTGATTTCTGGAGTGAAGGATCAAGTCGAGTCTC</span>
+<span class="n">NC_036242.1:529827    </span> <span class="e">TTCATAAGGAGCTTAGTTTGATGAAAGCGTTTCTCAAGGACTCCAGGGAGAAACGTAATGAATCAGAATATGTTAGGGAGTCGGTTAGACAAATCACCGC</span>
+<span class="n">NC_036242.1:529727    </span> <span class="e">GGTTGCTTATAAGGCTGAGGATATCATCGACACATTTGTTGTCAATGAAGCATCTAAAAAGAGGAGAGGAGTGAAAAAAATGATCCCTGGATTTGGTAAC</span>
+<span class="n">NC_036242.1:529627    </span> <span class="e">AAAAATCTCCTTAATCTTGCGAAAGATATTGAATCCATAAAGACAACAGTGAAGGAGATTTATGATAAGAAAATGTGTGGAATTGAAAGCCTACAAAATG</span>
+<span class="n">NC_036242.1:529527    </span> <span class="e">GAGAGCCTTCACGTAGAAGTGCGAGACAGAAAAGAGAGCCTTTTGTGGAGGATGAAAATGTTGTAGGCTTTGATGAGGAGGCTAGAACCATTATTGATCG</span>
+<span class="n">NC_036242.1:529427    </span> <span class="e">CCTCACTGAAGGGTCAGAGCAGCTGGAAATTGTCTCAGTTGTTGGCATGGGTGGACTTGGTAAAACGACGTTGGCTAGAAAAGTTTATTCTGATCCCCGT</span>
+<span class="n">NC_036242.1:529327    </span> <span class="e">ATTGAATATCACTTCTATCTACGCGCATGGACATATGTTTCTCAAGAATACAGTAGAAGGGAAGTGTTTCTTGGCATTTTAGAGTCTCTAAATCTCAATT</span>
+<span class="n">NC_036242.1:529227    </span> <span class="e">TCGACCAAATGTACAAAATGAGTGATGAAAAGTTGGCTGAGGAACTATGCAAACATTTGAGGAACAACAAATATCTCATTGTCATTGATGATGTGTGGAC</span>
+<span class="n">NC_036242.1:529127    </span> <span class="e">AAAAGAAGCTTGGGATGATCTTAGAAGAGCCTTCCCAAAAACTAAACTAGGGAGCAGGATATTGCTAACAAGCAGAAACACAGAGGTCGCTAAGCTTGCT</span>
+<span class="n">NC_036242.1:529027    </span> <span class="e">GACCCTTATAGTCATCCTCATCATTTGCGTTTTCTGACTGAAGAAGAAAGTTGGGAGTTACTCTGCAGAAAGGTTTTTGGAAGAGGCAGCTGCCCTTCAG</span>
+<span class="n">NC_036242.1:528927    </span> <span class="e">AGCTAGAGAACCTTGGAAAAATAATTGCCACGAAATGTTGTGGACTTCCTCTTGCAATTGTGGTTATCTCTGGGCTTCTTATAAAGAAAGATAAAAATCG</span>
+<span class="n">NC_036242.1:528827    </span> <span class="e">TGATTGGTGGAGGAAGGTTGCTGAAAGTGTTAGTTCGTATGTTGCTAAAGACCCGAAGCAATGCATGGATGTGCTGGCACTAAGTTACAGACACTTACCA</span>
+<span class="n">NC_036242.1:528727    </span> <span class="e">GAGCACTTGAAAATTTGCTTTCTCTATTTTGGAGTTTTTCCTGAAGACTATGAGATCCCTGTTTGGAAATTACTCAGATTATGGGCTGCAGAGGGATTTA</span>
+<span class="n">NC_036242.1:528627    </span> <span class="e">TACAAGAAACAGAACACGAAGATTTAGAGGATACTGCAGAAGATTATTTGGAGGATCTTGTTGATAGAAATTTAGTCTTAGTGGGGAAGAGGAGGGCTAA</span>
+<span class="n">NC_036242.1:528527    </span> <span class="e">TGGTCGAATTAAGACTTGTCGCATTCATGATATGCTGCGTGATTTGTGCCTGAGAGAAGGCAAGGATGACAAGTTTTTGCAGGTGATAAAATCCTCTGAA</span>
+<span class="n">NC_036242.1:528427    </span> <span class="e">CAAAATCCTTTTCTATCCACCCCATTCGAGAATGACTGTCGTCGGCTTTGTATCCATTCAAAGATTCTTGAATTCATTTCTTCAAAGCCTTCATATCCAT</span>
+<span class="n">NC_036242.1:528327    </span> <span class="e">ATGTTCGCTCTTTCTTGTGTTTTGCTACAGAGGAAATGGATTTACCTCGGAGAGATACGTCATCCATATATGAAGCCTTTGAATTACTTAGAGTCTTGGA</span>
+<span class="n">NC_036242.1:528227    </span> <span class="e">TCTTAGACCCATCTGCTTTCCACTCTTCCCCAAAGAGTTAGATCACCTGGTTCACTTGAGGTTTATAGTCCTGTTTGGTCAATTTAAAAAGATCCCGTCA</span>
+<span class="n">NC_036242.1:528127    </span> <span class="e">CAAATTTCTTCCCTTTGGAATCTGCAAACACTCATTGTTAGAACAACATCTCGTGACCTCGACATTGAAGCGAATATTTGGAAAATGAAACAATTTAGAC</span>
+<span class="n">NC_036242.1:528027    </span> <span class="e">ATCTTTATGTAACTGGCTTAAGTCGCTTAAGTGGGCCTCTTGCTCAAACTCGAAGGGACAACGAAGATCCTTTTGTGCGAAGTAATATTAAAACCATTTC</span>
+<span class="n">NC_036242.1:527927    </span> <span class="e">TACTATTTTGCCTGATAGCTGCACAGAGAATGTATTGGCAAGAACTCCCGGTCTGAAGAAGCTTGGAATTCGCGGGAGGTTAGCTAAACTTATGGAGATA</span>
+<span class="n">NC_036242.1:527827    </span> <span class="e">AGGGGAGGATCAAGTTTGTTCGATAATCTTTCAAAATTGGGCAAGCTTGAGACATTGAAGCTACTAAATGATACATATCCTGAACCTCCTGCCCATTGTG</span>
+<span class="n">NC_036242.1:527727    </span> <span class="e">TAGTTCCAGGTCTTCCACAACATTACAAGTTTCCACCAAATTTGAAGAAACTAACTTTATCTGATACCTTGCTGGACTGGGGGCATATGTCGACGCTAGG</span>
+<span class="n">NC_036242.1:527627    </span> <span class="e">AGTTCTGCCAAACCTTGAAGTGCTGAAATTAAAAGACAATGCTTTTGAGGGAAGTCACTGGAAGCCACTAGACGGGGGCTTTCGTCTGCTGAAGGTGTTG</span>
+<span class="n">NC_036242.1:527527    </span> <span class="e">CAGATTGGAAAGACTAATTTGGTTCGTTGGGATGCATTAGGTCATCACTTCCCGAAACTTCAATCCGTGGTTCTTAAGCATTGTACAAGTCTTGTGGCAA</span>
+<span class="n">NC_036242.1:527427    </span> <span class="e">TTCCTTCTGGTTTAGGGGAAGTGTCTGTGCTCCAGAACATGGAACTATATTGGCCCACTAAAACTGCTGTGGTTTCTGCCAGAGTAATTCATCAGCAAAA</span>
+<span class="n">NC_036242.1:527327    </span> <span class="e">GCTACAATTGCAGTCAAAGCAGCAACAAGTGAACAATTTGTTTAAGCTTGTCATCTATCCGCCAGACTGCTAG</span><span class="f">cgactgcttacattacaggtaagcaaa</span>
+<span class="n">NC_036242.1:527227    </span> <span class="f">tgaactcttattgttattcttgttttcgaagtttgtctacctttcttgtttcagaaaactcgtgggaaaattt</span></pre></details>
+<h2 id="b1_4_Sp_NRC0">b1_4_Sp_NRC0: Salvia splendens XP_042010753.1</h2>
+<table><tr><th>Genome file</th><td>Salvia_splendens_genome.fna</td></tr><tr><th>Locus</th><td>NC_056043.1:10897732-10900756, strand -</td></tr><tr><th>Construct covered by genome</th><td>residues 1-889 of 889</td></tr><tr><th>Genome translation vs construct</th><td>100.0% identical; 0 difference(s)</td></tr><tr><th>Start codon</th><td>ATG</td></tr><tr><th>Stop codon</th><td>TGA at NC_056043.1:10897732-10897734</td></tr></table>
+<div class="ok">Genome encodes the construct exactly: same protein, in frame, with a stop codon.</div>
+<h3>Exons (transcript order)</h3><table><tr><th>#</th><th>genomic start-end</th><th>length (nt)</th><th>CDS nt</th></tr><tr><td>1</td><td>10900316-10900756</td><td>441</td><td>1-441</td></tr><tr><td>2</td><td>10897732-10899960</td><td>2229</td><td>442-2670</td></tr></table>
+<h3>Introns</h3><table><tr><th>after exon</th><th>genomic</th><th>size (nt)</th><th>donor</th><th>acceptor</th><th>canonical</th><th>protein position</th></tr><tr><td>1</td><td>10899961-10900315</td><td>355</td><td>GT</td><td>AG</td><td>yes</td><td>after residue 147, phase 0</td></tr></table>
+<h3>Other NRC0 proteins aligned to the same locus</h3><table><tr><th>protein</th><th>identity</th><th>positive</th><th>aligned</th><th>3' end vs construct (nt)</th></tr><tr><td>b2_1_Ob_2_NRC0</td><td>0.54</td><td>0.72</td><td>1-891/897</td><td>-6</td></tr><tr><td>b2_2_Ml_NRC0</td><td>0.80</td><td>0.88</td><td>1-889/889</td><td>+0</td></tr><tr><td>b2_3_Si_NRC0</td><td>0.82</td><td>0.90</td><td>1-892/892</td><td>+0</td></tr><tr><td>b2_4_Sa_NRC0</td><td>0.69</td><td>0.81</td><td>1-881/881</td><td>-18</td></tr><tr><td>b2_5_Am_NRC0</td><td>0.57</td><td>0.74</td><td>1-892/892</td><td>+0</td></tr><tr><td>b1_1_Mg_NRC0</td><td>0.78</td><td>0.88</td><td>1-893/893</td><td>+0</td></tr><tr><td>b1_2_Ob__1_NRC0</td><td>0.54</td><td>0.72</td><td>1-891/897</td><td>-6</td></tr><tr><td>b1_3_Oe_NRC0</td><td>0.56</td><td>0.72</td><td>1-890/890</td><td>+0</td></tr><tr><td>REF_Sly_NRC0</td><td>0.57</td><td>0.73</td><td>1-887/887</td><td>+0</td></tr></table>
+<h3>Construct protein</h3><pre>   1 MADAAVEFLL ENLKQLLLYN ANLILDVKDQ VELLYNDLTL FKAFLKDSTE KRSKHETVKE
+  61 LVKHIRNVVY EAEDAIDTFV AHAAVHKARK HIGKAIHFMD YSKKLHSVAH KIQSIRLRVK
+ 121 DIYENKKFGF EALHIGGGSD RASKEKKAPI VEEDNVVGFE DEAEKVVDLL NRGSVDLEVI
+ 181 SIVGMPGLGK TTLAKMIYRD PKIEYEFYKR AWVYVSQDYS RKEVFLHILS SFVQLTDDMY
+ 241 KMNDENLAKE LSQLLDKSKY LVVMDDVWTE EAWNDLKIAF PKNNKGSRIL ITSRIKKVAK
+ 301 HANPNAEPHN LRFLNPDESW RLLQRKALGS ENCPDELVRD GRHIANVCRG LPLAIVVIGG
+ 361 VLLEKGMDGW GQVASCVDAY IAMDEAKRMD SFIALSYNDL PYHLKACFIY LGMFPEDFEI
+ 421 PVWKLVRLWI AEGFIQHKEG MSLEDYAEEY LEDLVNRNLV MVGEFRSNGK LKTCRVHDML
+ 481 REFCKKEAQE ENFFQEIRRF DQSTFVSSNP ASERYRRLSI HSRVLNYISS KPNGPQVRSF
+ 541 LCFSTEESIL PPEHISSIPA AFKLLRVLDG RSIIFTRFPT DLTQLVHLRY IVLSCTFKIL
+ 601 PAALSSLWNI QTLVVETSSR TLEIKADIWK MIQLRHVKTS ASTTLPRPLS KSRKSKDDVL
+ 661 MIGNLQTLST ISPESCTEDM FARIPNLKVL GIRGQLAKLL ENKGGSMLFD GLGKLSHLEN
+ 721 LKLLNDVFPR PPSEGRLTSL PQRYKFPTKL KKLTLSDTLL DWKEMSTLGM LENLEILKLK
+ 781 DNAFKGNWWQ PDDGGFRSLK ILHIGRTDLV TWHASAHHFP RLRNLFLKHC TYLGSLPLGF
+ 841 AEILSLQFID LYCTNTSAAA SARTIKQKKE EILGNQGTIL KLSVYPPDQ </pre>
+<h3>Genomic sequence (transcript orientation; EXONS bold capitals, introns lowercase, flanks grey)</h3><details><summary>show sequence</summary><pre><span class="n">NC_056043.1:10900856  </span> <span class="f">agacttggtgaattgagcgaggtttggtgtgaatcggaagataagaaacgacgaccactgcttcactctcaccgttgaccaccgagtgaagaagactccg</span>
+<span class="n">NC_056043.1:10900756  </span> <span class="e">ATGGCCGACGCCGCCGTGGAGTTCCTTCTGGAGAATCTGAAGCAGCTGCTTCTCTACAATGCTAACCTCATCCTAGACGTGAAGGATCAGGTCGAGCTCC</span>
+<span class="n">NC_056043.1:10900656  </span> <span class="e">TCTACAACGACCTCACCTTGTTCAAGGCCTTCCTCAAGGACTCCACCGAGAAGCGGAGCAAGCACGAGACGGTCAAGGAGCTCGTCAAGCACATCCGCAA</span>
+<span class="n">NC_056043.1:10900556  </span> <span class="e">CGTCGTCTACGAGGCCGAGGACGCAATCGACACCTTCGTAGCCCACGCCGCCGTTCACAAGGCGCGGAAGCACATTGGCAAAGCCATCCATTTCATGGAT</span>
+<span class="n">NC_056043.1:10900456  </span> <span class="e">TACTCCAAGAAGCTTCACAGCGTGGCGCATAAGATTCAGTCGATTCGTTTGAGAGTGAAGGATATTTACGAGAATAAGAAGTTTGGATTCGAAGCTCTGC</span>
+<span class="n">NC_056043.1:10900356  </span> <span class="e">ACATTGGGGGCGGATCTGACCGAGCCTCCAAGGAGAAAAAG</span><span class="i">gtgcagtaattaaaagagtaaaatatcttcgatttttttgttaccttttctgtaaattt</span>
+<span class="n">NC_056043.1:10900256  </span> <span class="i">gacatgataattttgctgaattagatcatgattctgaactgttttccattgttggtgaaggattattatcatgaatcgattatcgaacatcgtagtgtga</span>
+<span class="n">NC_056043.1:10900156  </span> <span class="i">ttaatttactgaaattcgatatgataagttaattttgttgaatcgagtgtgagcaagtttttatgtatcagagatgattatgatttctgaactctttgtt</span>
+<span class="n">NC_056043.1:10900056  </span> <span class="i">tgccattgttggtgaagattatgatcatgaagccacgattctaatcggattaatttgttgaaccaattttatctgaccaagtcattttggatacag</span><span class="e">GCTC</span>
+<span class="n">NC_056043.1:10899956  </span> <span class="e">CGATTGTTGAAGAAGACAATGTTGTGGGATTCGAAGATGAGGCAGAAAAAGTGGTGGATCTTCTCAATAGAGGATCTGTTGATCTTGAAGTCATCTCGAT</span>
+<span class="n">NC_056043.1:10899856  </span> <span class="e">CGTTGGTATGCCAGGGCTTGGTAAGACGACATTGGCTAAAATGATTTATCGTGATCCGAAAATCGAGTACGAATTCTACAAGCGTGCTTGGGTTTATGTT</span>
+<span class="n">NC_056043.1:10899756  </span> <span class="e">TCTCAAGACTACAGTCGTAAAGAAGTGTTCCTCCACATTCTAAGTAGTTTTGTGCAACTCACTGACGATATGTATAAGATGAATGACGAAAATCTGGCTA</span>
+<span class="n">NC_056043.1:10899656  </span> <span class="e">AAGAGCTCTCTCAACTCTTGGATAAATCGAAGTACTTGGTTGTTATGGACGACGTGTGGACTGAGGAGGCGTGGAATGATCTCAAGATTGCCTTCCCCAA</span>
+<span class="n">NC_056043.1:10899556  </span> <span class="e">GAACAACAAGGGGAGTAGAATCTTGATAACTAGTCGGATCAAGAAGGTTGCCAAGCATGCTAATCCGAATGCAGAACCTCATAATCTGCGGTTTTTAAAT</span>
+<span class="n">NC_056043.1:10899456  </span> <span class="e">CCAGACGAGAGTTGGAGGTTGCTCCAGAGGAAGGCATTGGGTTCAGAGAATTGCCCTGATGAATTGGTGAGAGATGGAAGACATATAGCCAATGTTTGCC</span>
+<span class="n">NC_056043.1:10899356  </span> <span class="e">GTGGTTTACCACTTGCAATTGTCGTGATTGGAGGGGTTCTGCTAGAGAAAGGGATGGACGGGTGGGGGCAGGTTGCTAGTTGTGTGGATGCATACATTGC</span>
+<span class="n">NC_056043.1:10899256  </span> <span class="e">CATGGATGAGGCGAAACGCATGGATAGTTTCATAGCTCTCAGTTACAATGACCTGCCTTACCACTTGAAAGCATGTTTTATCTACCTTGGGATGTTTCCA</span>
+<span class="n">NC_056043.1:10899156  </span> <span class="e">GAGGATTTTGAGATCCCCGTGTGGAAATTGGTTCGCTTATGGATTGCAGAAGGATTCATACAACACAAGGAGGGGATGAGCCTGGAGGATTACGCGGAGG</span>
+<span class="n">NC_056043.1:10899056  </span> <span class="e">AATACTTAGAGGATCTTGTCAATAGAAATTTGGTGATGGTGGGAGAGTTCAGATCCAATGGTAAACTCAAAACATGTCGTGTTCATGACATGTTGCGTGA</span>
+<span class="n">NC_056043.1:10898956  </span> <span class="e">GTTCTGCAAAAAAGAAGCACAAGAAGAGAATTTCTTCCAAGAAATAAGGCGTTTTGATCAAAGCACTTTTGTGTCTTCCAATCCAGCCTCTGAAAGGTAT</span>
+<span class="n">NC_056043.1:10898856  </span> <span class="e">CGCCGCCTTTCCATTCATTCCCGCGTCTTGAATTATATCTCCTCAAAACCAAATGGCCCACAAGTTCGTTCGTTCTTGTGCTTCTCGACTGAGGAGAGTA</span>
+<span class="n">NC_056043.1:10898756  </span> <span class="e">TCCTACCGCCAGAGCACATCTCATCCATCCCTGCTGCATTTAAGTTGCTCCGAGTGTTAGATGGCCGCTCCATCATTTTCACGCGTTTTCCCACTGATCT</span>
+<span class="n">NC_056043.1:10898656  </span> <span class="e">CACTCAACTCGTCCATTTGAGGTATATAGTACTTTCTTGCACCTTTAAGATTCTTCCTGCTGCCTTATCCAGCCTTTGGAACATTCAAACTCTAGTTGTT</span>
+<span class="n">NC_056043.1:10898556  </span> <span class="e">GAGACTTCTTCGCGCACACTTGAAATCAAAGCGGATATATGGAAGATGATTCAGTTGAGGCATGTGAAAACCAGTGCATCCACTACTCTGCCACGCCCTC</span>
+<span class="n">NC_056043.1:10898456  </span> <span class="e">TCTCTAAATCAAGAAAGAGTAAAGATGATGTCTTGATGATAGGGAACCTACAAACCCTTTCAACCATATCGCCCGAGAGTTGCACAGAGGACATGTTTGC</span>
+<span class="n">NC_056043.1:10898356  </span> <span class="e">CAGGATTCCCAACCTGAAAGTTCTAGGCATTCGTGGTCAGTTGGCTAAACTTCTCGAGAATAAGGGCGGGAGCATGCTATTTGATGGTCTCGGGAAACTG</span>
+<span class="n">NC_056043.1:10898256  </span> <span class="e">AGCCATCTCGAAAATCTGAAGTTGTTGAATGATGTGTTTCCTCGTCCACCTTCAGAAGGGAGATTGACTAGCCTTCCTCAGAGGTACAAATTCCCAACAA</span>
+<span class="n">NC_056043.1:10898156  </span> <span class="e">AGCTCAAGAAACTCACTCTCTCAGATACTTTACTCGATTGGAAGGAGATGTCGACTCTAGGAATGCTGGAAAACCTTGAGATCCTCAAATTGAAAGATAA</span>
+<span class="n">NC_056043.1:10898056  </span> <span class="e">TGCATTTAAGGGAAATTGGTGGCAGCCAGATGATGGCGGCTTTCGTTCTCTCAAAATTCTGCATATTGGAAGGACCGATCTAGTGACCTGGCATGCTTCG</span>
+<span class="n">NC_056043.1:10897956  </span> <span class="e">GCTCATCACTTCCCCAGGCTTAGAAATCTTTTCCTTAAACACTGCACTTACCTCGGGTCACTTCCCTTAGGCTTTGCAGAAATTTTGAGTCTCCAGTTTA</span>
+<span class="n">NC_056043.1:10897856  </span> <span class="e">TTGATCTATATTGTACAAACACATCAGCTGCTGCTTCTGCTAGAACCATTAAGCAGAAAAAGGAAGAGATTCTAGGCAATCAAGGGACCATATTGAAGCT</span>
+<span class="n">NC_056043.1:10897756  </span> <span class="e">CTCTGTTTATCCTCCGGATCAATGA</span><span class="f">tcgtcactcactcgattgacctcaatccttcacaggtaactgaaaataaaaactttcaagcaacaattaactgtt</span>
+<span class="n">NC_056043.1:10897656  </span> <span class="f">tattttggtaattaaggtttgagat</span></pre></details>
+</body></html>
